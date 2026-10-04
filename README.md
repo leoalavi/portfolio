@@ -246,46 +246,45 @@ Live site: [https://www.leoalavi.dev](https://www.leoalavi.dev)
 
 ## 📌 Featured Portfolio Projects
 
-### 1. Syllabus Sync - Full-Stack Student Platform with Integrated AI Assistant
+### 1. Syllabus Sync - Full-Stack Student Productivity Platform
 
-A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information, with an integrated AI assistant (Sylla) built into the platform for explanations, summaries, flashcards, quizzes and study planning.
-
-Built with Next.js, React, TypeScript and Supabase, with accessibility, authentication, automated testing and CI/CD. Selected for the Macquarie University Incubator.
+A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information, with a connected AI-assisted study layer through Sylla. Selected for the Macquarie University Incubator in May 2026.
 
 | | |
 | :--- | :--- |
-| **Stack** | Next.js · React · TypeScript · Supabase · Vercel AI SDK · Tailwind CSS |
+| **Stack** | Next.js · React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · Vitest · Playwright |
 | **Status** | MQ Incubator |
-| **Links** | [Live Platform](https://syllabus-sync.app) · [Source](https://github.com/leoalavi/syllabus-sync) · [Sylla Repo](https://github.com/leoalavi/Sylla) |
+| **Links** | [Live Platform](https://syllabus-sync.app) · [Project Info](https://info.syllabus-sync.app) · [Source](https://github.com/leoalavi/syllabus-sync) · [Sylla Repo](https://github.com/leoalavi/Sylla) |
 
-### 2. Sylla - AI-Powered Study Assistant
+### 2. Sylla - AI-Assisted Study Platform
 
-An AI-powered study assistant with streaming responses, persistent conversation history and reusable study workflows for summaries, explanations, flashcards, quizzes and study planning. Operates independently and as an integrated assistant within the wider Syllabus Sync ecosystem.
+An AI-assisted study application with streaming responses, persistent conversation history and reusable study workflows, built as a connected study layer within the broader Syllabus Sync ecosystem. Still under active development.
 
 | | |
 | :--- | :--- |
 | **Stack** | Next.js · React · TypeScript · Tailwind CSS · Vercel AI SDK · Supabase · Vitest |
-| **Status** | Live |
-| **Links** | [Live App](https://sylla.syllabus-sync.app) · [Source](https://github.com/leoalavi/Sylla) |
+| **Status** | In development |
+| **Links** | [Live App](https://sylla.syllabus-sync.app/) · [Source](https://github.com/leoalavi/Sylla) |
 
-### 3. MQ Navigation - Flutter Campus Navigation App
+### 3. Campus Navigation - Flutter Campus Navigation App
 
-Building a Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations, with destination-based deep linking to and from Syllabus Sync.
+A Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations, with destination-based deep linking from Syllabus Sync.
 
 | | |
 | :--- | :--- |
 | **Stack** | Flutter · Dart · GoRouter · Deep Linking · GitHub Actions · Flutter Testing |
 | **Status** | In development |
-| **Links** | [Source](https://github.com/leoalavi/MQ_Navigation) · [MQ Journey Repo](https://github.com/leoalavi/MQ-Journey) |
+| **Links** | [Source](https://github.com/leoalavi/Campus-Navigation) |
 
-### 4. Astronomy Open Night - Flutter Event Navigation App
+### 4. Astronomy Open Night 2026 - Flutter Event Navigation App
 
-A Flutter event navigation app co-developed for Macquarie University's Astronomy Open Night, providing event information, venue navigation and Google Maps walking directions. Currently in external testing and preparing for App Store and Google Play distribution. Developed by student app developers, not an official Macquarie University product.
+A Flutter event navigation app co-developed and launched for Macquarie University's Astronomy Open Night 2026, supporting event information, venue discovery and Google Maps walking directions, available on the Apple App Store and the web. A real, student-developed project used at a live event; not an official Macquarie University product.
 
 | | |
 | :--- | :--- |
 | **Stack** | Flutter · Dart · Google Maps SDK · Deep Linking · Xcode |
-| **Status** | External testing, pre-release |
+| **Status** | Launched, live event (July 2026 - September 2026) |
+| **Links** | [App Store](https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067) · [Web App](https://aon.syllabus-sync.app/) |
 
 ### 5. Salesforce AI Retail Agent
 

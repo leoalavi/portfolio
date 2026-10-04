@@ -17,7 +17,7 @@ export interface CaseStudy {
   stakeholderImpact: string;
   /** Current Status */
   currentStatus: string;
-  /** What I Would Improve Next — explicitly planned/roadmap items only */
+  /** What I Would Improve Next: explicitly planned/roadmap items only */
   nextSteps?: string;
   /** Optional custom heading for the nextSteps section (defaults to "Future Direction") */
   nextStepsLabel?: string;
@@ -31,7 +31,7 @@ export interface Project {
     | "Applied AI Product"
     | "Mobile Development"
     | "AI / Machine Learning";
-  /** Concise recruiter-facing status badge, e.g. "Live", "External TestFlight", "Industry Project" */
+  /** Concise recruiter-facing status badge, e.g. "In Development", "Launched · Live Event", "Industry Project" */
   status?: string;
   year: string;
   description: string;
@@ -43,6 +43,12 @@ export interface Project {
     repoLabel?: string;
     repoAlt?: string;
     repoAltLabel?: string;
+    /** Project information / marketing site */
+    info?: string;
+    infoLabel?: string;
+    /** App Store listing */
+    store?: string;
+    storeLabel?: string;
   };
   /** Full structured case study, used by flagship projects with a detail page */
   caseStudy?: CaseStudy;
@@ -65,20 +71,19 @@ export interface Project {
 export const projects: Record<string, Project> = {
   "syllabus-sync": {
     slug: "syllabus-sync",
-    title: "Syllabus Sync: Full-Stack Student Platform with Integrated AI Assistant",
+    title: "Syllabus Sync: Full-Stack Student Productivity Platform",
     category: "Full-Stack Web",
     status: "MQ Incubator",
     year: "Dec 2025 – Present",
     resumeHide: true,
     description:
-      "A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information. Sylla, an integrated AI assistant built into the platform, adds AI-assisted explanations, summaries, flashcards, quizzes and study planning. Selected for the Macquarie University Incubator.",
+      "A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information, with a connected AI-assisted study layer through Sylla. Selected for the Macquarie University Incubator in May 2026.",
     tags: [
       "Next.js",
       "React",
       "TypeScript",
       "Supabase",
       "PostgreSQL",
-      "Vercel AI SDK",
       "Tailwind CSS",
       "Vitest",
       "Playwright",
@@ -87,48 +92,39 @@ export const projects: Record<string, Project> = {
       repo: "https://github.com/leoalavi/syllabus-sync",
       demo: "https://syllabus-sync.app",
       demoLabel: "Live Platform",
+      info: "https://info.syllabus-sync.app",
+      infoLabel: "Project Info",
       repoAlt: "https://github.com/leoalavi/Sylla",
-      repoAltLabel: "Sylla (AI Assistant) Repo",
+      repoAltLabel: "Sylla Repo",
     },
     caseStudy: {
       context:
-        "Macquarie University students juggle deadlines, timetables and study material across scattered tools, with no single place that also helps them study more effectively. Syllabus Sync was co-founded to bring academic planning and campus information into one platform, with an integrated AI assistant to help students study within the same product.",
+        "Macquarie University students juggle deadlines, timetables and study material across scattered tools. Syllabus Sync was co-founded to bring academic planning and campus information into one platform, with a connected AI-assisted study layer alongside it.",
       whatIBuilt:
-        "A full-stack web platform built with Next.js, React, TypeScript and Supabase (PostgreSQL), covering academic planning, deadlines, events and campus information, with authentication and a responsive, accessible UI. Sylla, built with the Vercel AI SDK, is integrated directly into the platform and provides AI-assisted explanations, summaries, flashcards, quizzes, study planning and persistent study conversations.",
+        "A full-stack web platform built with Next.js, React, TypeScript and Supabase (PostgreSQL), covering academic planning, deadlines, events and campus information, with authentication and a responsive, accessible UI. Sylla adds a connected AI-assisted study layer, and Campus Navigation is a connected mobile companion that receives destination deep links from the platform.",
       contribution:
-        "Co-founder and developer. I own the frontend architecture, responsive design and accessibility, the Supabase database and authentication layer, and the integration of the AI assistant into the main product, alongside automated testing and CI/CD.",
+        "Co-founder and developer, working collaboratively with the team. Contribute to frontend development, authentication, responsive design, accessibility and automated testing, and implemented the destination-based deep linking between Syllabus Sync and Campus Navigation.",
       architecture:
-        "Next.js App Router with a Supabase Postgres backend for data and authentication, and the Vercel AI SDK for the assistant's streaming responses and persistent conversation history. The AI assistant is built as an integrated feature area within the platform rather than a separate application.",
-      challenges:
-        "Balancing a broad academic-planning feature set with a genuinely useful AI assistant meant being deliberate about scope, keeping the study tools (summaries, flashcards, quizzes, planning) focused rather than open-ended, and keeping authentication and data access consistent across both the planning and AI-assisted parts of the platform.",
+        "Next.js with a Supabase (PostgreSQL) backend for data and authentication. Sylla is a separate, connected application that uses the Vercel AI SDK for streaming responses and persistent conversation history.",
       testing:
-        "Automated testing with Vitest and Playwright, with CI/CD via GitHub Actions and Vercel for continuous deployment.",
+        "Automated testing with Vitest and Playwright, with CI/CD via GitHub Actions and Vercel.",
       deployment: "Live, deployed on Vercel.",
       stakeholderImpact:
-        "In active use by students, and presented to Macquarie University academics and stakeholders, leading to selection for the Macquarie University Incubator for further validation, mentoring and product development.",
+        "Presented to Macquarie University academics and stakeholders, leading to selection for the Macquarie University Incubator in May 2026. Participating in customer discovery, product validation, mentoring and founder development through the Incubator and the EDUCATE accelerator.",
       currentStatus:
-        "Live and actively developed, with the AI assistant available inside the platform.",
+        "Live and in active development. Sylla is an early-stage AI-assisted study layer.",
       nextSteps:
-        "Planned: deeper personalisation of study recommendations and expanded evaluation of the AI assistant's outputs as it develops further. Not yet implemented.",
+        "Planned: deeper personalisation of study support and expanded evaluation of the AI-assisted features as they develop. Not yet implemented.",
     },
-    fullDescription:
-      "Syllabus Sync is a full-stack student productivity platform built with Next.js, React, TypeScript, Tailwind CSS and Supabase (PostgreSQL), covering academic planning, deadlines, events and campus information. An integrated AI assistant, built with the Vercel AI SDK, provides AI-assisted explanations, summaries, flashcards, quizzes, study planning and persistent study conversations directly inside the platform.",
-    highlights: [
-      "Co-founded and co-developed a full-stack student productivity platform with an integrated AI study assistant",
-      "Own frontend architecture, responsive design, accessibility and authentication using Next.js, TypeScript and Supabase",
-      "Integrated an AI assistant (Vercel AI SDK) directly into the platform for explanations, summaries, flashcards, quizzes and study planning",
-      "Wrote Vitest test coverage and configured GitHub Actions and Vercel CI/CD pipelines for reliable delivery",
-      "Presented to Macquarie University academics and stakeholders, leading to selection for the Macquarie University Incubator",
-    ],
   },
   sylla: {
     slug: "sylla",
-    title: "Sylla – AI-Powered Study Assistant",
+    title: "Sylla – AI-Assisted Study Platform",
     category: "Applied AI Product",
-    status: "Live",
+    status: "In Development",
     year: "July 2026 – Present",
     description:
-      "An AI-powered study assistant with streaming responses, persistent conversation history and reusable study workflows for summaries, explanations, flashcards, quizzes and study planning. Designed to operate independently and as an integrated assistant within the wider Syllabus Sync ecosystem.",
+      "An AI-assisted study application with streaming responses, persistent conversation history and reusable study workflows. Designed as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem and still under active development.",
     tags: [
       "Next.js",
       "React",
@@ -140,25 +136,27 @@ export const projects: Record<string, Project> = {
     ],
     links: {
       repo: "https://github.com/leoalavi/Sylla",
-      demo: "https://sylla.syllabus-sync.app",
+      demo: "https://sylla.syllabus-sync.app/",
       demoLabel: "Live App",
     },
     fullDescription:
-      "Sylla is an AI-powered study assistant built with Next.js, React, TypeScript, Tailwind CSS, Supabase and the Vercel AI SDK, providing streaming responses, persistent conversation history and reusable study workflows for summaries, explanations, flashcards, quizzes and study planning.",
+      "Sylla is an AI-assisted study application built with Next.js, React, TypeScript, Tailwind CSS, Supabase and the Vercel AI SDK. It supports streaming responses, persistent conversation history and reusable study workflows, and is designed as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem.",
+    impact:
+      "Under active development. Early features cover explanations, summaries and structured learning support. Further capabilities are planned and not yet implemented.",
     highlights: [
-      "Built an AI-powered study assistant with streaming responses, persistent conversation history and reusable study workflows using Next.js, TypeScript, Supabase and the Vercel AI SDK",
-      "Designed and implemented structured workflows for summaries, explanations, flashcards, quizzes and study planning",
-      "Designed Sylla to operate both independently and as an integrated assistant within the wider Syllabus Sync ecosystem",
+      "Built an AI-assisted study application with streaming responses, persistent conversation history and reusable study workflows using Next.js, TypeScript, Supabase and the Vercel AI SDK",
+      "Developed early study features and workflows for explanations, summaries and structured learning support",
+      "Designed Sylla as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem",
     ],
   },
-  "mq-navigation": {
-    slug: "mq-navigation",
-    title: "MQ Navigation – Flutter Campus Navigation App",
+  "campus-navigation": {
+    slug: "campus-navigation",
+    title: "Campus Navigation – Flutter Campus Navigation App",
     category: "Mobile Development",
     status: "In Development",
     year: "March 2026 – Present",
     description:
-      "Building a Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations. Implemented destination-based deep linking between Syllabus Sync and the mobile app, enabling direct web-to-mobile navigation, with a mobile-first, accessibility-focused interface and automated Flutter testing.",
+      "Building a Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations. Implemented destination-based deep linking from Syllabus Sync, enabling direct web-to-mobile navigation, with a mobile-first, accessibility-focused interface and automated Flutter testing.",
     tags: [
       "Flutter",
       "Dart",
@@ -168,17 +166,15 @@ export const projects: Record<string, Project> = {
       "Flutter Testing",
     ],
     links: {
-      repo: "https://github.com/leoalavi/MQ_Navigation",
-      repoAlt: "https://github.com/leoalavi/MQ-Journey",
-      repoAltLabel: "MQ Journey Repo",
+      repo: "https://github.com/leoalavi/Campus-Navigation",
     },
     caseStudy: {
       context:
-        "Finding buildings, transport and services across a large campus is a common problem for students and visitors. MQ Navigation was built to solve this as a general-purpose campus navigation app.",
+        "Finding buildings, transport and services across a large campus is a common problem for students and visitors. Campus Navigation was built to solve this as a general-purpose campus navigation app.",
       whatIBuilt:
         "A Flutter app with destination discovery, route previews, transport information and access to key university locations, built with GoRouter for navigation and deep linking. It receives destination-based deep links from the Syllabus Sync web platform.",
       contribution:
-        "Co-developed the app in Flutter and Dart. Contributed the navigation architecture, the Syllabus Sync deep-linking integration, and the accessibility-focused interface.",
+        "Co-developed the app in Flutter and Dart. Contributed the navigation flows, the destination-based deep-linking integration with Syllabus Sync, and the accessibility-focused interface.",
       architecture:
         "Flutter and Dart, with GoRouter for routing and deep linking. Mobile-first, accessibility-focused interface.",
       testing: "Automated Flutter testing with GitHub Actions CI.",
@@ -186,56 +182,44 @@ export const projects: Record<string, Project> = {
       stakeholderImpact: "Connected to Syllabus Sync via destination deep links.",
       currentStatus: "Pre-release. Core navigation features are being built out.",
       nextSteps:
-        "MQ Journey was originally built as a separate Open Day experience. The plan is to integrate it into MQ Navigation as an optional event mode, so Open Day visitors can access event-specific content without a separate app. This integration is planned and not yet implemented.",
+        "MQ Journey was originally built as a separate Open Day experience. The plan is to integrate it into Campus Navigation as an optional event mode, so Open Day visitors can access event-specific content without a separate app. This integration is planned and not yet implemented.",
       nextStepsLabel: "MQ Journey and Open Day",
     },
-    fullDescription:
-      "MQ Navigation is a Flutter app with destination discovery, route previews, transport information and access to key university locations, built with GoRouter for navigation and deep linking. It receives destination-based deep links from the Syllabus Sync web platform.",
-    highlights: [
-      "Co-developed a Flutter campus navigation app covering destination discovery, route previews and transport information",
-      "Implemented destination-based deep linking between Syllabus Sync and the mobile app",
-      "Built a mobile-first, accessibility-focused interface with automated Flutter testing via GitHub Actions CI",
-    ],
   },
   "astronomy-open-night": {
     slug: "astronomy-open-night",
-    title: "Astronomy Open Night – Flutter Event Navigation App",
+    title: "Astronomy Open Night 2026 – Flutter Event Navigation App",
     category: "Mobile Development",
-    status: "External Testing · Pre-release",
-    year: "August 2026 – Present",
+    status: "Launched · Live Event",
+    year: "July 2026 – September 2026",
     description:
-      "Co-developing a Flutter event navigation app for Macquarie University's Astronomy Open Night, supporting event information, venue navigation and in-app Google Maps walking directions. Currently in external testing and preparing for App Store and Google Play distribution. Developed by student app developers, not an official Macquarie University product.",
+      "Co-developed and launched a Flutter event navigation app for Macquarie University's Astronomy Open Night 2026, supporting event information, venue discovery and Google Maps walking directions. A real, student-developed project used at a live event, available on the Apple App Store and the web. Not an official Macquarie University product.",
     tags: ["Flutter", "Dart", "Google Maps SDK", "Deep Linking", "Xcode"],
-    links: {},
+    links: {
+      store: "https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067",
+      storeLabel: "App Store",
+      demo: "https://aon.syllabus-sync.app/",
+      demoLabel: "Web App",
+    },
     caseStudy: {
       context:
-        "Astronomy Open Night needed a way for attendees to find venues, sessions and walking routes across campus on the night. I worked with the Astronomy Open Night organiser team and course staff to scope and build a dedicated navigation app for the real event, not a classroom exercise. This is a standalone project, separate from MQ Navigation.",
+        "Astronomy Open Night 2026 needed a way for attendees to find venues, sessions and walking routes across campus on the night. A student team, including me, worked with the organiser team and course staff to build a dedicated navigation app for the real event. This is a standalone project, separate from Syllabus Sync and Campus Navigation.",
       whatIBuilt:
-        "A Flutter mobile app for event navigation and destination discovery, covering venue and event information, campus locations and directions, and in-app Google Maps integration that provides walking directions from the user's current location to a selected venue. The app supports deep linking, event-specific content, and was built with accessibility considerations throughout.",
+        "A Flutter app for event navigation and venue discovery, covering event information, campus locations and in-app Google Maps walking directions from the user's current location to a selected venue. It supports deep linking and event-specific content, with accessibility considered throughout.",
       contribution:
-        "Co-developed the app in Flutter, contributing navigation, the Google Maps walking-directions integration and event-specific content. I personally led the release engineering: Apple signing, bundle identifier, certificates and provisioning through Xcode and App Store Connect, TestFlight group setup, and the Google Play developer account setup.",
+        "Co-developed the app in Flutter. Contributed to mobile development, testing, release preparation and the live event rollout across iOS and web, including iOS signing, provisioning and TestFlight setup through Xcode and App Store Connect.",
       architecture:
-        "Built in Flutter, with in-app Google Maps integration for walking directions and an event-specific content setup scoped to Astronomy Open Night's venues and sessions.",
+        "Built in Flutter, with in-app Google Maps integration for walking directions and an event-specific content setup scoped to the event's venues and sessions.",
       challenges:
-        "Coordinating a real release timeline against a fixed event date meant getting Apple's signing, provisioning and TestFlight process right under time pressure, and incorporating organiser feedback on content and venues without derailing the release schedule.",
+        "Coordinating a release against a fixed event date meant getting Apple's signing, provisioning and TestFlight process right under time pressure, and incorporating organiser feedback on content and venues without derailing the schedule.",
       testing:
-        "Final testing and an external organiser review cycle through TestFlight ahead of public release, alongside Apple's standard review process for TestFlight builds.",
+        "Final testing and an external organiser review through TestFlight before the event.",
       deployment:
-        "Apple and Google Play developer accounts set up. The latest iOS build has been approved for external TestFlight, with external organiser review underway. In final release preparation for the App Store and Google Play, including privacy policy, store assets and metadata. Not yet publicly released.",
+        "Launched for Astronomy Open Night 2026 on the Apple App Store and the web, following external TestFlight testing and organiser review.",
       stakeholderImpact:
-        "Built directly with the Astronomy Open Night organiser team and Macquarie University course staff for a real event, including a stakeholder walkthrough and content updates from organisers.",
-      currentStatus: "External TestFlight review; final release preparation.",
-      nextSteps:
-        "Planned: public release on the Apple App Store and Google Play once organiser review and store submission are complete.",
+        "Built with the Astronomy Open Night organiser team and Macquarie University course staff, including a stakeholder walkthrough and organiser content updates. Supported attendees during the live event and gathered real-world feedback on usability and navigation.",
+      currentStatus: "Completed. Used at the live Astronomy Open Night 2026 event.",
     },
-    fullDescription:
-      "A Flutter mobile app for event navigation and destination discovery, covering venue and event information, campus locations and directions, and in-app Google Maps integration that provides walking directions from the user's current location to a selected venue. The app supports deep linking, event-specific content, and was built with accessibility considerations throughout.",
-    highlights: [
-      "Co-developed the app in Flutter, covering event navigation, venue and destination information, and in-app Google Maps walking directions",
-      "Configured Apple signing, bundle identifier, certificates and provisioning through Xcode and App Store Connect, and set up internal and external TestFlight groups",
-      "Set up the Google Play developer account and release track alongside the iOS release process",
-      "Coordinated a stakeholder walkthrough and organiser review with the Astronomy Open Night team and course staff ahead of submission",
-    ],
   },
   "salesforce-ai-retail-agent": {
     slug: "salesforce-ai-retail-agent",
@@ -262,13 +246,6 @@ export const projects: Record<string, Project> = {
       nextSteps:
         "Planned to begin in 2026, with scope refined once the project starts.",
     },
-    fullDescription:
-      "Planned scope: an AI-assisted retail experience covering product recommendations, customer requirements and related retail workflows, likely using external LLM APIs. Development has not started.",
-    highlights: [
-      "Upcoming Macquarie University PACE industry project with Salesforce as the sponsor",
-      "Planned focus on product recommendations, customer requirements and cross-sell/upsell workflows",
-      "Development has not started; scope will be refined once the project begins",
-    ],
   },
   "cifar-10-image-classification": {
     slug: "cifar-10-image-classification",
@@ -313,6 +290,8 @@ export interface Experience {
     demoLabel?: string;
     repo?: string;
     repoLabel?: string;
+    info?: string;
+    infoLabel?: string;
   };
 }
 
@@ -320,13 +299,13 @@ export const experiences: Experience[] = [
   {
     title: "Software Intern",
     company: "Calumino",
-    period: "July 2026 – Present",
+    period: "July 2026 – September 2026",
     type: "technical",
     description: [
-      "Contribute to internal software tools and computer vision-related review workflows, implementing features, debugging issues and validating changes within an established engineering codebase.",
-      "Develop and maintain Python-based tooling supporting internal review, annotation and computer vision workflows.",
-      "Investigate issues across application code and runtime environments, including tracing inconsistent review-tool behaviour to an outdated backend process serving a stale API version.",
-      "Collaborate with engineers through code reviews, technical discussions, testing and iterative development.",
+      "Contributed to internal software tools and computer vision-related review workflows, implementing features, debugging issues and validating changes within an established engineering codebase.",
+      "Developed and maintained Python-based tooling supporting internal review, annotation and computer vision workflows.",
+      "Investigated issues across application code and runtime environments, including tracing inconsistent review-tool behaviour to an outdated backend process serving a stale API version.",
+      "Collaborated with engineers through code reviews, technical discussions, testing and iterative development.",
     ],
   },
   {
@@ -338,13 +317,15 @@ export const experiences: Experience[] = [
     links: {
       demo: "https://syllabus-sync.app",
       demoLabel: "syllabus-sync.app",
+      info: "https://info.syllabus-sync.app",
+      infoLabel: "Project Info",
       repo: "https://github.com/leoalavi/syllabus-sync",
       repoLabel: "GitHub",
     },
     description: [
-      "Co-founded and co-developed Syllabus Sync, a full-stack student productivity platform with integrated AI study tools through Sylla.",
-      "Contribute to frontend architecture, authentication, responsive design, accessibility and automated testing using Next.js, TypeScript and Supabase.",
-      "Implemented destination-based deep linking between Syllabus Sync and MQ Navigation, enabling direct web-to-mobile campus navigation.",
+      "Co-founded and co-developed Syllabus Sync, a full-stack student productivity platform with connected AI-assisted study functionality through Sylla.",
+      "Contribute to frontend development, authentication, responsive design, accessibility and automated testing using Next.js, TypeScript and Supabase.",
+      "Implemented destination-based deep linking between Syllabus Sync and Campus Navigation, enabling direct web-to-mobile campus navigation.",
       "Participate in customer discovery, product validation, mentoring and founder development through the Macquarie University Incubator and EDUCATE accelerator.",
     ],
   },
@@ -355,7 +336,7 @@ export const experiences: Experience[] = [
     note: "Promoted from a three-month internship to a paid development role",
     type: "technical",
     description: [
-      "Improved the company's WordPress website across mobile responsiveness, usability and page performance.",
+      "Improved the company website across mobile responsiveness, usability and page performance.",
       "Automated recurring internal coordination workflows using Monday.com, reducing manual follow-up and improving visibility of task ownership and progress.",
       "Collaborated with stakeholders to translate business requirements into practical website and workflow improvements.",
     ],
@@ -395,7 +376,7 @@ export const education: Education[] = [
     details: [
       "Majors: Artificial Intelligence · Web and Mobile Application Development",
       "WAM: 75/100 (Distinction)",
-      "Coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures, algorithms and applied AI.",
+      "Relevant coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.",
     ],
   },
   {
@@ -403,7 +384,7 @@ export const education: Education[] = [
     institution: "TAFE NSW",
     period: "July 2022 – July 2023",
     details: [
-      "Practical training in HTML, CSS, JavaScript, PHP, MySQL, responsive design and database-driven application development.",
+      "Practical training included HTML, CSS, JavaScript, PHP, MySQL, responsive design and database-driven application development.",
     ],
   },
 ];
@@ -442,18 +423,6 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    label: "Applied AI",
-    skills: [
-      "Vercel AI SDK",
-      "LLM Integration",
-      "PyTorch",
-      "Computer Vision",
-      "Transfer Learning",
-      "Model Evaluation",
-      "Grad-CAM",
-    ],
-  },
-  {
     label: "Testing & DevOps",
     skills: [
       "Git",
@@ -464,6 +433,18 @@ export const skillGroups: SkillGroup[] = [
       "Flutter Testing",
       "CI/CD",
       "Vercel",
+    ],
+  },
+  {
+    label: "Applied AI",
+    skills: [
+      "Vercel AI SDK",
+      "LLM Integration",
+      "PyTorch",
+      "Computer Vision",
+      "Transfer Learning",
+      "Model Evaluation",
+      "Grad-CAM",
     ],
   },
 ];

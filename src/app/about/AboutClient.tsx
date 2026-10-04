@@ -47,59 +47,49 @@ Full-Stack, Mobile & Applied AI · Macquarie University
 
             <div className="glass-card p-6 md:p-8 space-y-4">
               <p className="text-text-secondary leading-relaxed">
-                I am an Australian citizen and final-year Bachelor of Information
-                Technology student at{" "}
+                I am a final-year Bachelor of Information Technology student at{" "}
                 <span className="text-foreground font-medium">
                   Macquarie University
                 </span>
-                , majoring in Artificial Intelligence and Web and Mobile
-                Application Development. I am graduating in November 2026 and
-                seeking graduate and junior software engineering opportunities
-                in Sydney.
+                , majoring in Artificial Intelligence and Web &amp; Mobile
+                Application Development, graduating in November 2026. I am an
+                Australian citizen seeking graduate software engineering and
+                technology opportunities.
               </p>
               <p className="text-text-secondary leading-relaxed">
-                My work spans full-stack web development, Flutter mobile
-                applications and applied AI. I primarily work with TypeScript,
-                React, Next.js, Flutter, Dart, Python, Supabase and
-                PostgreSQL, with practical experience in API integration,
-                authentication, deep linking, accessibility, automated
-                testing and CI/CD.
+                I have hands-on experience across software engineering,
+                full-stack web development, Flutter mobile applications and
+                applied AI. I primarily work with TypeScript, React, Next.js,
+                Flutter, Dart, Python, Supabase and PostgreSQL.
               </p>
               <p className="text-text-secondary leading-relaxed">
-                I am currently a{" "}
+                I recently completed a{" "}
                 <span className="text-foreground font-medium">
-                  Software Intern at Calumino
+                  Software Internship at Calumino
                 </span>
-                , contributing to internal software and data workflows,
-                including Python-based tooling, computer vision-related
-                review systems, debugging, testing and feature development
-                within an established engineering codebase.
-              </p>
-              <p className="text-text-secondary leading-relaxed">
-                I also co-founded{" "}
+                , working on internal software tools and computer vision-related
+                review workflows. I also co-founded{" "}
                 <span className="text-accent-light font-medium">
                   Syllabus Sync
                 </span>
-                , a full-stack student productivity platform with integrated
-                AI study tools through Sylla, selected for the{" "}
+                , a full-stack student productivity platform with a connected
+                AI-assisted study layer through Sylla, selected for the{" "}
                 <span className="text-foreground font-medium">
                   Macquarie University Incubator
                 </span>
                 .
               </p>
               <p className="text-text-secondary leading-relaxed">
-                Alongside this, I have worked on Flutter mobile applications
-                including{" "}
+                Alongside this, I have worked on Flutter apps including{" "}
                 <span className="text-accent-light font-medium">
-                  MQ Navigation
+                  Campus Navigation
                 </span>{" "}
-                and the{" "}
+                and{" "}
                 <span className="text-accent-light font-medium">
-                  Astronomy Open Night event navigation app
+                  Astronomy Open Night 2026
                 </span>
-                , gaining practical experience in mobile navigation, deep
-                linking, accessibility, external testing and release
-                preparation.
+                , a separate event navigation app we co-developed and launched
+                for a live university event.
               </p>
               <p className="text-text-secondary leading-relaxed">
                 I am also preparing to begin a Macquarie University PACE

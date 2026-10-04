@@ -96,8 +96,8 @@ export default function Home() {
               className="space-y-4 mb-8"
             >
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1]">
-                <span className="text-foreground">Hi, I&apos;m </span>
-                <span className="text-gradient">Leo</span>
+                <span className="text-foreground">Leo </span>
+                <span className="text-gradient">Alavi</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-text-secondary">
                 Graduate Software Engineer
@@ -114,15 +114,12 @@ Full-Stack, Mobile & Applied AI · Graduating November 2026
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-lg text-text-secondary leading-relaxed max-w-xl mb-6"
             >
-I build full-stack web applications, Flutter mobile apps and applied
-              AI products, including a live student platform and a mobile app
-              currently in external testing for a university event. I&apos;m
-              a final-year IT
-              student at{" "}
+Building reliable, user-focused web, mobile and AI-assisted software
+              products. Final-year IT student at{" "}
               <span className="text-foreground font-medium">
                 Macquarie University
               </span>
-              , Software Intern at{" "}
+              , recently completed a Software Internship at{" "}
               <span className="text-foreground font-medium">Calumino</span>,
               and co-founder of{" "}
               <span className="text-foreground font-medium">
@@ -143,7 +140,7 @@ I build full-stack web applications, Flutter mobile apps and applied
                   icon: GraduationCap,
                   text: "Macquarie University · Bachelor of Information Technology · November 2026",
                 },
-                { icon: Briefcase, text: "Software Intern @ Calumino" },
+                { icon: Briefcase, text: "Software Internship @ Calumino · Jul–Sep 2026" },
                 { icon: MapPin, text: "Sydney, Australia" },
               ].map(({ icon: Icon, text }) => (
                 <span
@@ -344,7 +341,7 @@ I build full-stack web applications, Flutter mobile apps and applied
               {
                 icon: Smartphone,
                 title: "Mobile Development",
-                desc: "Building cross-platform Flutter applications with Dart, responsive interfaces, app navigation, deep linking, local data and automated testing.",
+                desc: "Building cross-platform Flutter applications with Dart, responsive interfaces, app navigation, deep linking and automated testing.",
                 color: "text-secondary",
                 bg: "bg-secondary/10",
                 border: "border-secondary/20",
@@ -352,7 +349,7 @@ I build full-stack web applications, Flutter mobile apps and applied
               {
                 icon: Sparkles,
                 title: "Applied AI",
-                desc: "Developing AI-assisted product experiences and machine-learning projects using Python, PyTorch and the Vercel AI SDK, with streaming interfaces, model evaluation, interpretability and live deployments.",
+                desc: "Building early-stage AI-assisted product features and computer vision experiments using Python, PyTorch and the Vercel AI SDK, including streaming responses, model evaluation and interpretability.",
                 color: "text-warm",
                 bg: "bg-warm/10",
                 border: "border-warm/20",

@@ -21,7 +21,7 @@ import { experiences, education, skillGroups, projects } from "@/lib/data";
 import { SITE_URL } from "@/lib/constants";
 
 /** Curated project selection and order for the resume, independent of the main portfolio grid order */
-const resumeProjectOrder = ["astronomy-open-night", "sylla", "mq-navigation"];
+const resumeProjectOrder = ["astronomy-open-night", "sylla", "campus-navigation"];
 
 export function ResumeClient() {
   return (
@@ -142,11 +142,11 @@ export function ResumeClient() {
                 Web &amp; Mobile Application Development, with hands-on
                 experience across software engineering, full-stack web
                 development, Flutter mobile applications and applied AI.
-                Currently a Software Intern at Calumino and co-founder of
-                Syllabus Sync, with experience building, debugging and testing
-                real software products. Australian citizen graduating in
-                November 2026 and seeking graduate software engineering and
-                technology roles.
+                Recently completed a Software Internship at Calumino and
+                co-founded Syllabus Sync, with experience building, debugging,
+                testing and improving real software products. Australian
+                citizen graduating in November 2026 and seeking graduate
+                software engineering and technology roles.
               </p>
             </section>
           </AnimatedSection>
@@ -216,7 +216,7 @@ export function ResumeClient() {
                     <p className="text-sm text-text-secondary leading-relaxed">
                       {project.description}
                     </p>
-                    <div className="flex gap-3 mt-4">
+                    <div className="flex flex-wrap gap-x-3 gap-y-2 mt-4">
                       {project.links.repo && (
                         <a
                           href={project.links.repo}
@@ -245,6 +245,26 @@ export function ResumeClient() {
                           className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
                         >
                           {project.links.demoLabel ?? "Live Demo"} ↗
+                        </a>
+                      )}
+                      {project.links.store && (
+                        <a
+                          href={project.links.store}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
+                        >
+                          {project.links.storeLabel ?? "App Store"} ↗
+                        </a>
+                      )}
+                      {project.links.info && (
+                        <a
+                          href={project.links.info}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
+                        >
+                          {project.links.infoLabel ?? "Project Info"} ↗
                         </a>
                       )}
                     </div>
@@ -277,7 +297,7 @@ export function ResumeClient() {
                       <span className="text-xs text-text-muted">{exp.period}</span>
                     </div>
                     <ul className="space-y-1.5 mt-2">
-                      {exp.description.slice(0, 3).map((d) => (
+                      {exp.description.map((d) => (
                         <li key={d} className="flex items-start gap-2 text-sm text-text-secondary">
                           <span className="text-accent mt-1 shrink-0">▸</span>
                           {d}
@@ -294,6 +314,16 @@ export function ResumeClient() {
                             className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
                           >
                             <ExternalLink size={12} /> {exp.links.demoLabel ?? "Website"}
+                          </a>
+                        )}
+                        {exp.links.info && (
+                          <a
+                            href={exp.links.info}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
+                          >
+                            <ExternalLink size={12} /> {exp.links.infoLabel ?? "Project Info"}
                           </a>
                         )}
                         {exp.links.repo && (
@@ -321,7 +351,7 @@ export function ResumeClient() {
                 <div className="w-8 h-8 rounded-lg bg-warm/10 border border-warm/20 flex items-center justify-center">
                   <Users size={16} className="text-warm" />
                 </div>
-                <h3 className="text-lg font-bold text-foreground">Customer Experience</h3>
+                <h3 className="text-lg font-bold text-foreground">Additional Experience</h3>
               </div>
               <div className="space-y-4">
                 {experiences.filter((e) => e.type === "customer").map((exp) => (
@@ -368,7 +398,7 @@ export function ResumeClient() {
                     </div>
                     <p className="text-sm text-accent-light mb-2">{edu.institution}</p>
                     <ul className="space-y-1">
-                      {edu.details.slice(0, 2).map((d) => (
+                      {edu.details.map((d) => (
                         <li key={d} className="text-sm text-text-secondary">
                           • {d}
                         </li>

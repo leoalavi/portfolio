@@ -97,6 +97,26 @@ export function ProjectDetailClient({ project }: { project: Project }) {
                 <ExternalLink size={14} /> {project.links.demoLabel ?? "Live Demo"}
               </a>
             )}
+            {project.links.store && (
+              <a
+                href={project.links.store}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-accent/10 text-accent text-sm font-medium border border-accent/20 hover:bg-accent/20 transition-colors"
+              >
+                <ExternalLink size={14} /> {project.links.storeLabel ?? "App Store"}
+              </a>
+            )}
+            {project.links.info && (
+              <a
+                href={project.links.info}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-overlay-subtle text-text-secondary text-sm font-medium border border-border-subtle hover:border-accent/30 hover:text-accent transition-colors"
+              >
+                <ExternalLink size={14} /> {project.links.infoLabel ?? "Project Info"}
+              </a>
+            )}
             {project.links.repo && (
               <a
                 href={project.links.repo}

@@ -62,7 +62,7 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
       </div>
 
       {/* Links */}
-      <div className="flex items-center gap-4 mt-auto pt-1">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mt-auto pt-1">
         {project.links.repo && (
           <a
             href={project.links.repo}
@@ -94,6 +94,28 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
             onClick={(e) => e.stopPropagation()}
           >
             <ExternalLink size={14} /> {project.links.demoLabel ?? "Live Demo"}
+          </a>
+        )}
+        {project.links.store && (
+          <a
+            href={project.links.store}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1.5 text-xs font-medium text-text-secondary hover:text-accent transition-colors relative z-10"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <ExternalLink size={14} /> {project.links.storeLabel ?? "App Store"}
+          </a>
+        )}
+        {project.links.info && (
+          <a
+            href={project.links.info}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1.5 text-xs font-medium text-text-secondary hover:text-accent transition-colors relative z-10"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <ExternalLink size={14} /> {project.links.infoLabel ?? "Project Info"}
           </a>
         )}
         <span className="ml-auto flex items-center gap-1 text-xs font-medium text-text-muted group-hover:text-accent transition-colors">

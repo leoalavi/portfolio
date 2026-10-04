@@ -22,19 +22,17 @@ const geistMono = Geist_Mono({
 });
 
 const SITE_DESCRIPTION =
-  "Australian graduate software engineer based in Sydney, building full-stack web applications, Flutter mobile products and applied AI experiences with TypeScript, React, Next.js, Flutter and Python.";
+  "Graduate software engineer in Sydney building reliable, user-focused web, mobile and AI-assisted software products across full-stack development, Flutter and applied AI. Final-year IT student at Macquarie University and Australian citizen, graduating November 2026.";
 
 export const metadata: Metadata = {
   title: {
-    default: "Leo Alavi | Graduate Software Engineer",
+    default: "Leo Alavi | Graduate Software Engineer | Full-Stack, Mobile & Applied AI",
     template: "%s | Leo Alavi",
   },
   description: SITE_DESCRIPTION,
   keywords: [
     "Graduate Software Engineer",
     "Full-Stack Developer",
-    "Frontend Developer",
-    "Flutter Developer",
     "Next.js",
     "React",
     "TypeScript",
@@ -57,7 +55,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_AU",
     url: SITE_URL,
-    title: "Leo Alavi | Graduate Software Engineer",
+    title: "Leo Alavi | Graduate Software Engineer | Full-Stack, Mobile & Applied AI",
     description: SITE_DESCRIPTION,
     siteName: SITE_NAME,
     images: [
@@ -71,7 +69,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Leo Alavi | Graduate Software Engineer",
+    title: "Leo Alavi | Graduate Software Engineer | Full-Stack, Mobile & Applied AI",
     description: SITE_DESCRIPTION,
     images: ["/leo-profile.jpeg"],
   },

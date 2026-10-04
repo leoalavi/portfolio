@@ -284,7 +284,7 @@ A Flutter event navigation app co-developed and launched for Macquarie Universit
 | :--- | :--- |
 | **Stack** | Flutter · Dart · Google Maps SDK · Deep Linking · Xcode |
 | **Status** | Launched, live event (July 2026 - September 2026) |
-| **Links** | [App Store](https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067) · [Web App](https://aon.syllabus-sync.app/) |
+| **Links** | [App Store](https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067) · [Web App](https://aon.syllabus-sync.app/) · [Source](https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026) |
 
 ### 5. Salesforce AI Retail Agent
 

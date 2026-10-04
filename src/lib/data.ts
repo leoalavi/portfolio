@@ -200,6 +200,7 @@ export const projects: Record<string, Project> = {
       storeLabel: "App Store",
       demo: "https://aon.syllabus-sync.app/",
       demoLabel: "Web App",
+      repo: "https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026",
     },
     caseStudy: {
       context:

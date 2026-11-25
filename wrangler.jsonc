@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Portfolio on Cloudflare Workers (OpenNext), at www.leoalavi.dev.
+  "name": "portfolio",
+  "main": ".open-next/worker.js",
+
+  "compatibility_date": "2026-07-22",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+
+  // next/image optimisation through Cloudflare Images.
+  "images": {
+    "binding": "IMAGES",
+  },
+
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "portfolio",
+    },
+  ],
+
+  "observability": {
+    "enabled": true,
+  },
+
+  // Reachable on workers.dev until www.leoalavi.dev is switched from Vercel.
+  "workers_dev": true,
+}

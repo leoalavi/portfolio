@@ -9,7 +9,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 </div>
 
@@ -61,7 +61,7 @@ It includes:
 ║  🎬  Reduced-motion support                                          ║
 ║  🔍  SEO metadata, Open Graph and structured data                    ║
 ║  🗂️  Reusable project, experience and skills data                    ║
-║  🚀  Automated deployment through Vercel                             ║
+║  🚀  Deployed on Cloudflare Workers                                  ║
 ║  ✅  TypeScript and ESLint quality checks                            ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
@@ -100,7 +100,7 @@ It includes:
 | **Fonts** | Geist Sans and Geist Mono through `next/font` |
 | **Images** | Next.js Image optimisation |
 | **SEO** | Metadata API, Open Graph, Twitter Cards, canonical URLs and JSON-LD structured data |
-| **Deployment** | Vercel with automatic deployments |
+| **Deployment** | Cloudflare Workers (OpenNext), deployed manually |
 | **Quality** | ESLint, TypeScript, accessibility checks and production builds |
 
 <br/>
@@ -234,7 +234,27 @@ npm start
 
 ## Deployment
 
-The production website is deployed on Vercel and connected to the repository for automatic deployments.
+The production website runs on the Cloudflare Worker `portfolio` (moved from Vercel on 9 December 2026). There are no automatic deployments: pushing to GitHub changes nothing live.
+
+**Deploy** from a clean checkout (OpenNext copies `.env*` files into the build, so don't build from a folder that has any):
+
+```bash
+npm ci
+npm run lint
+CLOUDFLARE_ACCOUNT_ID=d630de5216d2cdc67a6497b7fc709ea4 npm run cf:deploy
+```
+
+Then check `https://www.leoalavi.dev`, `/projects` and `/Leo_Resume.pdf`.
+
+**Roll back** to the previous version (instant, no rebuild):
+
+```bash
+CLOUDFLARE_ACCOUNT_ID=d630de5216d2cdc67a6497b7fc709ea4 npx wrangler rollback --name portfolio
+```
+
+Or pick a version in Cloudflare → Workers & Pages → `portfolio` → Deployments. To restore an older commit, check it out and deploy it as above.
+
+**Domains** (all in Cloudflare): `www.leoalavi.dev` is the Worker route in `wrangler.jsonc`. `leoalavi.dev`, `pouyaalavi.dev` and `www.pouyaalavi.dev` redirect to it (308, path and query kept) with a Redirect Rule in each zone. Email forwarding (Cloudflare Email Routing MX records) is separate; leave those records alone.
 
 Live site: [https://www.leoalavi.dev](https://www.leoalavi.dev)
 

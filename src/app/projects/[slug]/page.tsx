@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { projects } from "@/lib/data";
 import { ProjectDetailClient } from "./ProjectDetailClient";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
 type Params = Promise<{ slug: string }>;
 
@@ -10,14 +11,11 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const project = projects[slug];
   if (!project) return { title: "Project Not Found" };
 
-  return {
+  return pageMetadata({
     title: project.title,
     description: project.description,
-    openGraph: {
-      title: `${project.title} | Leo Alavi`,
-      description: project.description,
-    },
-  };
+    path: `/projects/${slug}`,
+  });
 }
 
 export function generateStaticParams() {

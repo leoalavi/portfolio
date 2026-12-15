@@ -10,6 +10,7 @@ import { GITHUB_URL, LINKEDIN_URL, CONTACT_EMAIL } from "@/lib/constants";
 import { skillGroups, experiences, education } from "@/lib/data";
 import Link from "next/link";
 import Image from "next/image";
+import { PROFILE_IMAGE, PROFILE_IMAGE_ALT } from "@/lib/seo";
 
 export function AboutClient() {
   return (
@@ -64,7 +65,7 @@ export function AboutClient() {
                 Azure.
               </p>
               <p className="text-text-secondary leading-relaxed">
-                I recently completed a{" "}
+                I completed a{" "}
                 <span className="text-foreground font-medium">
                   Software Internship at Calumino
                 </span>
@@ -166,8 +167,9 @@ export function AboutClient() {
                 <div className="relative w-48 h-48 lg:w-56 lg:h-56 rounded-2xl p-0.5 bg-linear-to-br from-accent/40 via-secondary/20 to-accent/10">
                   <div className="w-full h-full rounded-2xl overflow-hidden bg-white ring-1 ring-border-subtle">
                     <Image
-                      src="/leo-profile.jpeg"
-                      alt="Leo Alavi"
+                      src={PROFILE_IMAGE}
+                      alt={PROFILE_IMAGE_ALT}
+                      unoptimized
                       width={400}
                       height={400}
                       priority

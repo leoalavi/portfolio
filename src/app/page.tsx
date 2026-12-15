@@ -23,6 +23,12 @@ import {
 } from "@/lib/utils";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  PROFILE_IMAGE,
+  PROFILE_IMAGE_ALT,
+  profilePageJsonLd,
+} from "@/lib/seo";
 
 /* ─── Ticker ─── */
 const TICKER = [
@@ -51,6 +57,7 @@ export default function Home() {
 
   return (
     <div>
+      <JsonLd data={profilePageJsonLd("")} />
       {/* ═══════════════════════════════════
           HERO
       ═══════════════════════════════════ */}
@@ -208,8 +215,9 @@ export default function Home() {
                 <div className="relative w-64 h-64 xl:w-72 xl:h-72 rounded-full p-1 bg-linear-to-br from-accent/40 via-secondary/20 to-accent/10">
                   <div className="w-full h-full rounded-full overflow-hidden bg-white ring-2 ring-border-subtle">
                     <Image
-                      src="/leo-profile.jpeg"
-                      alt="Leo Alavi, Software Engineer"
+                      src={PROFILE_IMAGE}
+                      alt={PROFILE_IMAGE_ALT}
+                      unoptimized
                       width={400}
                       height={400}
                       priority

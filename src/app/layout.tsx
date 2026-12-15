@@ -3,13 +3,14 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { SITE_URL } from "@/lib/constants";
+import { JsonLd } from "@/components/seo/JsonLd";
 import {
-  CONTACT_EMAIL,
-  GITHUB_URL,
-  LINKEDIN_URL,
-  SITE_URL,
-  SITE_NAME,
-} from "@/lib/constants";
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+  pageMetadata,
+  websiteJsonLd,
+} from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -21,15 +22,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_DESCRIPTION =
-  "Leo Alavi is a Software Engineer in Sydney working across full-stack, AI and cloud technologies. Information Technology graduate from Macquarie University.";
-
 export const metadata: Metadata = {
+  ...pageMetadata({ description: SITE_DESCRIPTION, path: "/" }),
   title: {
-    default: "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud",
+    default: SITE_TITLE,
     template: "%s | Leo Alavi",
   },
-  description: SITE_DESCRIPTION,
   keywords: [
     "Software Engineer",
     "Full-Stack Developer",
@@ -54,31 +52,6 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Leo Alavi", url: SITE_URL }],
   creator: "Leo Alavi",
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_AU",
-    url: SITE_URL,
-    title: "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud",
-    description: SITE_DESCRIPTION,
-    siteName: SITE_NAME,
-    images: [
-      {
-        url: "/leo-profile.jpeg",
-        width: 400,
-        height: 400,
-        alt: "Leo Alavi, Software Engineer",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary",
-    title: "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud",
-    description: SITE_DESCRIPTION,
-    images: ["/leo-profile.jpeg"],
-  },
   metadataBase: new URL(SITE_URL),
 };
 
@@ -87,51 +60,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const jsonLdString = JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Leo Alavi",
-    url: SITE_URL,
-
-    email: `mailto:${CONTACT_EMAIL}`,
-    jobTitle: "Software Engineer",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Sydney",
-      addressCountry: "Australia",
-    },
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: "Macquarie University",
-    },
-    knowsAbout: [
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Flutter",
-      "Python",
-      "Software Engineering",
-      "Full-Stack Development",
-      "Back-End Development",
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Web Development",
-      "Mobile Application Development",
-      "Cloud Computing",
-    ],
-    sameAs: [GITHUB_URL, LINKEDIN_URL],
-  }).replace(/</g, "\\u003c");
-
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
       <body className="bg-background text-foreground" suppressHydrationWarning>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: jsonLdString }}
-        />
+        <JsonLd data={websiteJsonLd} />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-60 focus:px-4 focus:py-2 focus:bg-accent focus:text-white focus:rounded-lg focus:text-sm"

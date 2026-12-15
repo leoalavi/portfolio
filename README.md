@@ -268,7 +268,7 @@ Live site: [https://www.leoalavi.dev](https://www.leoalavi.dev)
 
 ### 1. Syllabus Sync - Full-Stack Student Productivity Platform
 
-A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information, with a connected AI-assisted study layer through Sylla. Selected for the Macquarie University Incubator in May 2026.
+A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information, with a connected AI-assisted study layer through Sylla. Co-founded and co-developed with Raouf Abedini; my work includes frontend, authentication, accessibility and testing. Runs on Cloudflare Workers. Selected for the Macquarie University Incubator in May 2026.
 
 | | |
 | :--- | :--- |
@@ -278,27 +278,27 @@ A full-stack student productivity platform for Macquarie University students, co
 
 ### 2. Sylla - AI-Assisted Study Platform
 
-An AI-assisted study application with streaming responses, persistent conversation history and reusable study workflows, built as a connected study layer within the broader Syllabus Sync ecosystem. Still under active development.
+An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, built as a study layer for Syllabus Sync. Still under active development: live AI is switched off in the public demo, which returns labelled preview replies.
 
 | | |
 | :--- | :--- |
 | **Stack** | Next.js · React · TypeScript · Tailwind CSS · Vercel AI SDK · Supabase · Vitest |
 | **Status** | In development |
-| **Links** | [Live App](https://sylla.syllabus-sync.app/) · [Source](https://github.com/leoalavi/Sylla) |
+| **Links** | [Public Demo](https://sylla.syllabus-sync.app/) · [Source](https://github.com/leoalavi/Sylla) |
 
 ### 3. Campus Navigation - Flutter Campus Navigation App
 
-A Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations, with destination-based deep linking from Syllabus Sync.
+A Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations, with destination-based deep linking from Syllabus Sync. Co-developed with Mohammad Raouf Abedini; not yet released on the app stores.
 
 | | |
 | :--- | :--- |
 | **Stack** | Flutter · Dart · GoRouter · Deep Linking · GitHub Actions · Flutter Testing |
 | **Status** | In development |
-| **Links** | [Source](https://github.com/leoalavi/Campus-Navigation) |
+| **Links** | [Source](https://github.com/leoalavi/campus-navigation) |
 
 ### 4. Astronomy Open Night 2026 - Flutter Event Navigation App
 
-A Flutter event navigation app co-developed and launched for Macquarie University's Astronomy Open Night 2026, supporting event information, venue discovery and Google Maps walking directions, available on the Apple App Store and the web. A real, student-developed project used at a live event; not an official Macquarie University product.
+A Flutter event navigation app co-developed with Mohammad Raouf Abedini and launched for Macquarie University's Astronomy Open Night 2026, supporting event information, venue discovery and Google Maps walking directions, available on the Apple App Store and the web. A real, student-developed project used at a live event; not an official Macquarie University product.
 
 | | |
 | :--- | :--- |
@@ -353,7 +353,7 @@ No open-source licence file is currently included in this repository, so all rig
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=0a0a0f)](https://www.linkedin.com/in/leo-alavi/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-38bdf8?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0a0a0f)](https://github.com/leoalavi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-34d399?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=0a0a0f)](https://leoalavi.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-34d399?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0a0a0f)](https://leoalavi.dev)
 [![Email](https://img.shields.io/badge/Email-Contact-f59e0b?style=for-the-badge&logo=gmail&logoColor=09090b&labelColor=0a0a0f)](mailto:leo@leoalavi.dev)
 
 </div>

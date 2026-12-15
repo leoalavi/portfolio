@@ -101,18 +101,18 @@ export const projects: Record<string, Project> = {
       context:
         "Macquarie University students juggle deadlines, timetables and study material across scattered tools. Syllabus Sync was co-founded to bring academic planning and campus information into one platform, with a connected AI-assisted study layer alongside it.",
       whatIBuilt:
-        "A full-stack web platform built with Next.js, React, TypeScript and Supabase (PostgreSQL), covering academic planning, deadlines, events and campus information, with authentication and a responsive, accessible UI. Sylla adds a connected AI-assisted study layer, and Campus Navigation is a connected mobile companion that receives destination deep links from the platform.",
+        "A collaboratively built full-stack web platform using Next.js, React, TypeScript and Supabase (PostgreSQL), covering academic planning, deadlines, events and campus information, with authentication and a responsive, accessible UI. Sylla adds a connected AI-assisted study layer, and Campus Navigation is a connected mobile companion that receives destination deep links from the platform.",
       contribution:
-        "Co-founder and developer, working collaboratively with the team. Contribute to frontend development, authentication, responsive design, accessibility and automated testing, and implemented the destination-based deep linking between Syllabus Sync and Campus Navigation.",
+        "Co-founder and developer. Co-developed with Raouf Abedini, who co-maintains the backend and security. I contribute to frontend development, authentication, responsive design, accessibility and automated testing, and implemented the destination-based deep linking between Syllabus Sync and Campus Navigation.",
       architecture:
-        "Next.js with a Supabase (PostgreSQL) backend for data and authentication. Sylla is a separate, connected application that uses the Vercel AI SDK for streaming responses and persistent conversation history.",
+        "Next.js with a Supabase (PostgreSQL) backend for data and authentication. Sylla is a separate, connected application that uses the Vercel AI SDK for streaming chat, with conversation history saved in the browser. The platform runs on Cloudflare Workers through OpenNext.",
       testing:
-        "Automated testing with Vitest and Playwright, with CI/CD via GitHub Actions and Vercel.",
-      deployment: "Live, deployed on Vercel.",
+        "Automated testing with Vitest and Playwright, with CI/CD through GitHub Actions.",
+      deployment: "Live on Cloudflare Workers, using the OpenNext adapter.",
       stakeholderImpact:
         "Presented to Macquarie University academics and stakeholders, leading to selection for the Macquarie University Incubator in May 2026. Participating in customer discovery, product validation, mentoring and founder development through the Incubator and the EDUCATE accelerator.",
       currentStatus:
-        "Live and in active development. Sylla is an early-stage AI-assisted study layer.",
+        "Live and in active development. Sylla is an early-stage AI-assisted study layer; its live AI is switched off in the public demo.",
       nextSteps:
         "Planned: deeper personalisation of study support and expanded evaluation of the AI-assisted features as they develop. Not yet implemented.",
     },
@@ -124,7 +124,7 @@ export const projects: Record<string, Project> = {
     status: "In Development",
     year: "July 2026 – Present",
     description:
-      "An AI-assisted study application with streaming responses, persistent conversation history and reusable study workflows. Designed as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem and still under active development.",
+      "An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, designed as a study layer for Syllabus Sync. Under active development: the public demo returns labelled preview replies.",
     tags: [
       "Next.js",
       "React",
@@ -137,14 +137,14 @@ export const projects: Record<string, Project> = {
     links: {
       repo: "https://github.com/leoalavi/Sylla",
       demo: "https://sylla.syllabus-sync.app/",
-      demoLabel: "Live App",
+      demoLabel: "Public Demo",
     },
     fullDescription:
-      "Sylla is an AI-assisted study application built with Next.js, React, TypeScript, Tailwind CSS, Supabase and the Vercel AI SDK. It supports streaming responses, persistent conversation history and reusable study workflows, and is designed as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem.",
+      "Sylla is an AI-assisted study application built with Next.js, React, TypeScript, Tailwind CSS, Supabase and the Vercel AI SDK. It has a streaming chat interface, conversation history saved in the browser and early study workflows, and is designed as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem.",
     impact:
-      "Under active development. Early features cover explanations, summaries and structured learning support. Further capabilities are planned and not yet implemented.",
+      "Under active development. Live AI chat is implemented but switched off in the public demo, which returns clearly labelled preview replies. The study tools currently run on a mock provider.",
     highlights: [
-      "Built an AI-assisted study application with streaming responses, persistent conversation history and reusable study workflows using Next.js, TypeScript, Supabase and the Vercel AI SDK",
+      "Built an AI-assisted study application with streaming responses, conversation history and study workflows using Next.js, TypeScript, Supabase and the Vercel AI SDK",
       "Developed early study features and workflows for explanations, summaries and structured learning support",
       "Designed Sylla as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem",
     ],
@@ -166,7 +166,7 @@ export const projects: Record<string, Project> = {
       "Flutter Testing",
     ],
     links: {
-      repo: "https://github.com/leoalavi/Campus-Navigation",
+      repo: "https://github.com/leoalavi/campus-navigation",
     },
     caseStudy: {
       context:
@@ -174,15 +174,15 @@ export const projects: Record<string, Project> = {
       whatIBuilt:
         "A Flutter app with destination discovery, route previews, transport information and access to key university locations, built with GoRouter for navigation and deep linking. It receives destination-based deep links from the Syllabus Sync web platform.",
       contribution:
-        "Co-developed the app in Flutter and Dart. Contributed the navigation flows, the destination-based deep-linking integration with Syllabus Sync, and the accessibility-focused interface.",
+        "Co-developed with Mohammad Raouf Abedini in Flutter and Dart. I contributed the navigation flows, the destination-based deep-linking integration with Syllabus Sync, and the accessibility-focused interface.",
       architecture:
         "Flutter and Dart, with GoRouter for routing and deep linking. Mobile-first, accessibility-focused interface.",
       testing: "Automated Flutter testing with GitHub Actions CI.",
       deployment: "In development; not yet publicly released.",
       stakeholderImpact: "Connected to Syllabus Sync via destination deep links.",
-      currentStatus: "Pre-release. Core navigation features are being built out.",
+      currentStatus: "Pre-release and not yet on the app stores. The Open Day features from MQ Journey have been merged in.",
       nextSteps:
-        "MQ Journey was originally built as a separate Open Day experience. The plan is to integrate it into Campus Navigation as an optional event mode, so Open Day visitors can access event-specific content without a separate app. This integration is planned and not yet implemented.",
+        "MQ Journey was originally a separate Open Day app. It has since been merged into Campus Navigation as an opt-in Open Day mode. Full feature and physical-device testing is still to be completed.",
       nextStepsLabel: "MQ Journey and Open Day",
     },
   },
@@ -208,7 +208,7 @@ export const projects: Record<string, Project> = {
       whatIBuilt:
         "A Flutter app for event navigation and venue discovery, covering event information, campus locations and in-app Google Maps walking directions from the user's current location to a selected venue. It supports deep linking and event-specific content, with accessibility considered throughout.",
       contribution:
-        "Co-developed the app in Flutter. Contributed to mobile development, testing, release preparation and the live event rollout across iOS and web, including iOS signing, provisioning and TestFlight setup through Xcode and App Store Connect.",
+        "Co-developed with Mohammad Raouf Abedini, who built the passport/QR and 360° panorama subsystem. I contributed to mobile development, testing, release preparation and the live event rollout across iOS and web, including iOS signing, provisioning and TestFlight setup through Xcode and App Store Connect.",
       architecture:
         "Built in Flutter, with in-app Google Maps integration for walking directions and an event-specific content setup scoped to the event's venues and sessions.",
       challenges:

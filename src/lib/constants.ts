@@ -1,5 +1,5 @@
 export const SITE_URL = "https://www.leoalavi.dev";
-export const SITE_NAME = "Leo Alavi | Software Engineer";
+export const SITE_NAME = "Leo Alavi";
 
 export const CONTACT_EMAIL = "leo@leoalavi.dev";
 export const PHONE = "+61 451 519 624";

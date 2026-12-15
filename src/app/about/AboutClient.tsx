@@ -10,7 +10,12 @@ import { GITHUB_URL, LINKEDIN_URL, CONTACT_EMAIL } from "@/lib/constants";
 import { skillGroups, experiences, education } from "@/lib/data";
 import Link from "next/link";
 import Image from "next/image";
-import { PROFILE_IMAGE, PROFILE_IMAGE_ALT } from "@/lib/seo";
+import {
+  PROFILE_IMAGE,
+  PROFILE_IMAGE_ALT,
+  PROFILE_IMAGE_HEIGHT,
+  PROFILE_IMAGE_WIDTH,
+} from "@/lib/seo";
 
 export function AboutClient() {
   return (
@@ -170,10 +175,10 @@ export function AboutClient() {
                       src={PROFILE_IMAGE}
                       alt={PROFILE_IMAGE_ALT}
                       unoptimized
-                      width={400}
-                      height={400}
+                      width={PROFILE_IMAGE_WIDTH}
+                      height={PROFILE_IMAGE_HEIGHT}
                       priority
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                 </div>

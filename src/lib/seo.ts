@@ -11,7 +11,12 @@ export const SITE_TITLE = "Leo Alavi | Software Engineer | Full-Stack, AI & Clou
 export const SITE_DESCRIPTION =
   "Leo Alavi is a Software Engineer in Sydney working across full-stack, AI and cloud technologies. Information Technology graduate from Macquarie University.";
 
-export const PROFILE_IMAGE = "/leo-alavi.jpg";
+export const PROFILE_IMAGE = "/leo-alavi.webp";
+export const PROFILE_IMAGE_WIDTH = 444;
+export const PROFILE_IMAGE_HEIGHT = 517;
+// Square JPEG cut from the top of the same photo: social cards crop to a square
+// and do not all accept WebP.
+export const SOCIAL_IMAGE = "/leo-alavi.jpg";
 export const PROFILE_IMAGE_ALT =
   "Leo Alavi – Software Engineer in Sydney, Australia";
 
@@ -44,14 +49,14 @@ export function pageMetadata({
       title: fullTitle,
       description,
       images: [
-        { url: PROFILE_IMAGE, width: 400, height: 400, alt: PROFILE_IMAGE_ALT },
+        { url: SOCIAL_IMAGE, width: 444, height: 444, alt: PROFILE_IMAGE_ALT },
       ],
     },
     twitter: {
       card: "summary",
       title: fullTitle,
       description,
-      images: [{ url: PROFILE_IMAGE, alt: PROFILE_IMAGE_ALT }],
+      images: [{ url: SOCIAL_IMAGE, alt: PROFILE_IMAGE_ALT }],
     },
   };
 }
@@ -71,7 +76,7 @@ const person = {
   "@id": PERSON_ID,
   name: "Leo Alavi",
   url: SITE_URL,
-  image: `${SITE_URL}${PROFILE_IMAGE}`,
+  image: [`${SITE_URL}${PROFILE_IMAGE}`, `${SITE_URL}${SOCIAL_IMAGE}`],
   description: SITE_DESCRIPTION,
   jobTitle: "Software Engineer",
   email: `mailto:${CONTACT_EMAIL}`,

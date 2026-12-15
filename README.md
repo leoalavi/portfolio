@@ -131,7 +131,7 @@ src/
 │   ├── data.ts           # Shared project, experience, education and skills data
 │   └── utils.ts          # Shared utilities and Framer Motion variants
 └── public/
-    └── leo-profile.jpeg  # Public images and downloadable assets
+    └── leo-alavi.webp   # Public images and downloadable assets
 ```
 
 <br/>

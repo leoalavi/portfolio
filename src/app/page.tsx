@@ -27,6 +27,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import {
   PROFILE_IMAGE,
   PROFILE_IMAGE_ALT,
+  PROFILE_IMAGE_HEIGHT,
+  PROFILE_IMAGE_WIDTH,
   profilePageJsonLd,
 } from "@/lib/seo";
 
@@ -218,10 +220,10 @@ export default function Home() {
                       src={PROFILE_IMAGE}
                       alt={PROFILE_IMAGE_ALT}
                       unoptimized
-                      width={400}
-                      height={400}
+                      width={PROFILE_IMAGE_WIDTH}
+                      height={PROFILE_IMAGE_HEIGHT}
                       priority
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                 </div>

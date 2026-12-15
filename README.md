@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=7C3AED&center=true&vCenter=true&width=860&lines=Leo+Alavi+%E2%80%94+Graduate+Software+Engineer;Full-Stack+Web+%C2%B7+Flutter+Mobile+%C2%B7+Applied+AI;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;Sydney%2C+Australia+%C2%B7+Australian+Citizen+%C2%B7+Graduating+November+2026;Open+to+Graduate+Software+Roles)](https://leoalavi.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=7C3AED&center=true&vCenter=true&width=860&lines=Leo+Alavi+%E2%80%94+Software+Engineer;Full-Stack+%C2%B7+AI+%C2%B7+Cloud;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;Sydney%2C+Australia+%C2%B7+Australian+Citizen+%C2%B7+Macquarie+BIT+2026;Open+to+Software+Engineering+Roles)](https://leoalavi.dev)
 
 <!-- Badges -->
 ![Next.js](https://img.shields.io/badge/Next.js_16-000?style=for-the-badge&logo=nextdotjs)
@@ -19,11 +19,11 @@
 
 # leoalavi.dev - Personal Portfolio
 
-> **A modern personal portfolio built with Next.js, React, TypeScript and Tailwind CSS, showcasing my full-stack web, Flutter mobile and applied AI projects.**
+> **A modern personal portfolio built with Next.js, React, TypeScript and Tailwind CSS, showcasing my full-stack, AI and Flutter mobile projects.**
 
-This repository contains the personal portfolio of **Leo Alavi**, an Australian citizen and final-year Bachelor of Information Technology student at Macquarie University, majoring in Artificial Intelligence and Web and Mobile Application Development and graduating in November 2026.
+This repository contains the personal portfolio of **Leo Alavi**, a software engineer and Australian citizen who completed a Bachelor of Information Technology at Macquarie University in 2026, majoring in Artificial Intelligence and Web and Mobile Application Development.
 
-The website presents my software-engineering experience, technical projects, education and current focus across full-stack web development, Flutter mobile development and applied AI.
+The website presents my software-engineering experience, technical projects, education and current focus across full-stack development, AI and cloud technologies.
 
 **[🔗 Live Site](https://www.leoalavi.dev)** &nbsp;·&nbsp; **[💼 LinkedIn](https://linkedin.com/in/leo-alavi)** &nbsp;·&nbsp; **[🐙 GitHub](https://github.com/leoalavi)**
 
@@ -76,7 +76,7 @@ It includes:
 
 | Page | Description |
 | :--- | :--- |
-| **Home** | Graduate-software-engineer introduction, technology overview, featured projects, focus areas, skills and contact call to action |
+| **Home** | Software engineer introduction, technology overview, featured projects, focus areas, skills and contact call to action |
 | **About** | Professional summary, technical focus, experience, education and availability for graduate roles |
 | **Projects** | Project gallery covering full-stack web, Flutter mobile and applied AI work, with live demos and source links where available |
 | **Resume** | Web-based resume with professional summary, skills, projects, experience, education and downloadable PDF |
@@ -341,11 +341,11 @@ No open-source licence file is currently included in this repository, so all rig
 ### `> ping --author`
 
 ```
-> Target      : Leo Alavi — Graduate Software Engineer
+> Target      : Leo Alavi — Software Engineer
 > University  : Macquarie University
 > Degree      : Bachelor of Information Technology
 > Majors      : Artificial Intelligence and Web and Mobile Application Development
-> Graduating  : November 2026
+> Completed   : 2026
 > Location    : Sydney, Australia
 > Citizenship : Australian citizen
 > Status      : [●] ONLINE — open to graduate and junior software-engineering opportunities

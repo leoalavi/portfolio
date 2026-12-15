@@ -240,12 +240,12 @@ export const projects: Record<string, Project> = {
         "Planned scope: an AI-assisted retail experience covering product recommendations, customer requirements and related retail workflows, likely using external LLM APIs. Development has not started, so this reflects the intended direction rather than built functionality.",
       contribution:
         "My specific role and contributions will be defined once the project begins.",
-      deployment: "Not started. Expected to begin later in 2026.",
+      deployment: "Not started.",
       stakeholderImpact:
         "Salesforce is the industry sponsor for this upcoming Macquarie University PACE project.",
       currentStatus: "Upcoming. Development has not started.",
       nextSteps:
-        "Planned to begin in 2026, with scope refined once the project starts.",
+        "Scope to be refined once the project starts.",
     },
   },
   "cifar-10-image-classification": {
@@ -337,7 +337,7 @@ export const experiences: Experience[] = [
     note: "Promoted from a three-month internship to a paid development role",
     type: "technical",
     description: [
-      "Improved the company website across mobile responsiveness, usability and page performance.",
+      "Improved the company’s WordPress website across mobile responsiveness, usability and page performance.",
       "Automated recurring internal coordination workflows using Monday.com, reducing manual follow-up and improving visibility of task ownership and progress.",
       "Collaborated with stakeholders to translate business requirements into practical website and workflow improvements.",
     ],
@@ -373,10 +373,10 @@ export const education: Education[] = [
   {
     degree: "Bachelor of Information Technology",
     institution: "Macquarie University",
-    period: "July 2023 – November 2026",
+    period: "July 2023 – December 2026",
     details: [
       "Majors: Artificial Intelligence · Web and Mobile Application Development",
-      "WAM: 75/100 (Distinction)",
+      "WAM: 76/100 (Distinction)",
       "Relevant coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.",
     ],
   },
@@ -424,6 +424,10 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    label: "Cloud & Deployment",
+    skills: ["AWS (Foundational)", "Microsoft Azure (Foundational)", "Vercel"],
+  },
+  {
     label: "Testing & DevOps",
     skills: [
       "Git",
@@ -433,11 +437,10 @@ export const skillGroups: SkillGroup[] = [
       "Playwright",
       "Flutter Testing",
       "CI/CD",
-      "Vercel",
     ],
   },
   {
-    label: "Applied AI",
+    label: "Artificial Intelligence",
     skills: [
       "Vercel AI SDK",
       "LLM Integration",

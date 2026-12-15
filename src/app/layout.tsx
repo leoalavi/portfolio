@@ -22,17 +22,23 @@ const geistMono = Geist_Mono({
 });
 
 const SITE_DESCRIPTION =
-  "Graduate software engineer in Sydney building reliable, user-focused web, mobile and AI-assisted software products across full-stack development, Flutter and applied AI. Final-year IT student at Macquarie University and Australian citizen, graduating November 2026.";
+  "Leo Alavi is a Software Engineer in Sydney working across full-stack, AI and cloud technologies. Information Technology graduate from Macquarie University.";
 
 export const metadata: Metadata = {
   title: {
-    default: "Leo Alavi | Graduate Software Engineer | Full-Stack, Mobile & Applied AI",
+    default: "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud",
     template: "%s | Leo Alavi",
   },
   description: SITE_DESCRIPTION,
   keywords: [
-    "Graduate Software Engineer",
+    "Software Engineer",
     "Full-Stack Developer",
+    "Artificial Intelligence",
+    "Backend Developer",
+    "Cloud Technologies",
+    "Mobile Development",
+    "Python",
+    "Information Technology Graduate",
     "Next.js",
     "React",
     "TypeScript",
@@ -43,7 +49,7 @@ export const metadata: Metadata = {
     "PyTorch",
     "Web Development",
     "Leo Alavi",
-    "Graduate Developer Sydney",
+    "Software Engineer Sydney",
     "Macquarie University",
   ],
   authors: [{ name: "Leo Alavi", url: SITE_URL }],
@@ -55,7 +61,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_AU",
     url: SITE_URL,
-    title: "Leo Alavi | Graduate Software Engineer | Full-Stack, Mobile & Applied AI",
+    title: "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud",
     description: SITE_DESCRIPTION,
     siteName: SITE_NAME,
     images: [
@@ -63,13 +69,13 @@ export const metadata: Metadata = {
         url: "/leo-profile.jpeg",
         width: 400,
         height: 400,
-        alt: "Leo Alavi",
+        alt: "Leo Alavi, Software Engineer",
       },
     ],
   },
   twitter: {
     card: "summary",
-    title: "Leo Alavi | Graduate Software Engineer | Full-Stack, Mobile & Applied AI",
+    title: "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud",
     description: SITE_DESCRIPTION,
     images: ["/leo-profile.jpeg"],
   },
@@ -86,8 +92,9 @@ export default function RootLayout({
     "@type": "Person",
     name: "Leo Alavi",
     url: SITE_URL,
-email: `mailto:${CONTACT_EMAIL}`,
-    jobTitle: "Graduate Software Engineer",
+
+    email: `mailto:${CONTACT_EMAIL}`,
+    jobTitle: "Software Engineer",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Sydney",
@@ -103,7 +110,14 @@ email: `mailto:${CONTACT_EMAIL}`,
       "Next.js",
       "Flutter",
       "Python",
-      "Applied AI",
+      "Software Engineering",
+      "Full-Stack Development",
+      "Back-End Development",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Web Development",
+      "Mobile Application Development",
+      "Cloud Computing",
     ],
     sameAs: [GITHUB_URL, LINKEDIN_URL],
   }).replace(/</g, "\\u003c");

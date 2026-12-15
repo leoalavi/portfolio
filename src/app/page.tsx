@@ -83,8 +83,7 @@ export default function Home() {
                 <span className="relative rounded-full h-2 w-2 bg-success" />
               </span>
               <span className="text-xs font-medium text-text-secondary">
-                Available for graduate roles · Australian citizen · Graduating
-                November 2026
+                Open to graduate and junior roles · Australian citizen · Sydney
               </span>
             </motion.div>
 
@@ -100,10 +99,10 @@ export default function Home() {
                 <span className="text-gradient">Alavi</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-text-secondary">
-                Graduate Software Engineer
+                Software Engineer
               </h2>
               <p className="text-sm sm:text-base text-text-muted font-medium">
-Full-Stack, Mobile & Applied AI · Graduating November 2026
+                Full-Stack, AI &amp; Cloud
               </p>
             </motion.div>
 
@@ -114,14 +113,14 @@ Full-Stack, Mobile & Applied AI · Graduating November 2026
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-lg text-text-secondary leading-relaxed max-w-xl mb-6"
             >
-Building reliable, user-focused web, mobile and AI-assisted software
-              products. Final-year IT student at{" "}
+              Information Technology graduate from{" "}
               <span className="text-foreground font-medium">
                 Macquarie University
               </span>
-              , recently completed a Software Internship at{" "}
-              <span className="text-foreground font-medium">Calumino</span>,
-              and co-founder of{" "}
+              , building reliable web, mobile and AI-assisted software. Completed
+              a Software Internship at{" "}
+              <span className="text-foreground font-medium">Calumino</span> and
+              co-founded{" "}
               <span className="text-foreground font-medium">
                 Syllabus Sync
               </span>
@@ -138,9 +137,9 @@ Building reliable, user-focused web, mobile and AI-assisted software
               {[
                 {
                   icon: GraduationCap,
-                  text: "Macquarie University · Bachelor of Information Technology · November 2026",
+                  text: "Macquarie University · Bachelor of Information Technology · 2026",
                 },
-                { icon: Briefcase, text: "Software Internship @ Calumino · Jul–Sep 2026" },
+                { icon: Briefcase, text: "Software Intern at Calumino · Jul–Sep 2026" },
                 { icon: MapPin, text: "Sydney, Australia" },
               ].map(({ icon: Icon, text }) => (
                 <span
@@ -210,7 +209,7 @@ Building reliable, user-focused web, mobile and AI-assisted software
                   <div className="w-full h-full rounded-full overflow-hidden bg-white ring-2 ring-border-subtle">
                     <Image
                       src="/leo-profile.jpeg"
-                      alt="Leo Alavi, Graduate Software Engineer"
+                      alt="Leo Alavi, Software Engineer"
                       width={400}
                       height={400}
                       priority
@@ -333,7 +332,7 @@ Building reliable, user-focused web, mobile and AI-assisted software
               {
                 icon: Code2,
                 title: "Full-Stack Development",
-                desc: "Building accessible, database-driven web applications using React, Next.js, TypeScript, Supabase and PostgreSQL, with authentication, secure data access, testing and CI/CD.",
+                desc: "Building accessible web applications and their back ends with React, Next.js, TypeScript, Node.js, Supabase and PostgreSQL, including authentication, row-level security, testing and CI/CD. Foundational knowledge of AWS and Microsoft Azure.",
                 color: "text-accent",
                 bg: "bg-accent/10",
                 border: "border-accent/20",
@@ -348,7 +347,7 @@ Building reliable, user-focused web, mobile and AI-assisted software
               },
               {
                 icon: Sparkles,
-                title: "Applied AI",
+                title: "Applied AI & Machine Learning",
                 desc: "Building early-stage AI-assisted product features and computer vision experiments using Python, PyTorch and the Vercel AI SDK, including streaming responses, model evaluation and interpretability.",
                 color: "text-warm",
                 bg: "bg-warm/10",
@@ -437,13 +436,13 @@ Building reliable, user-focused web, mobile and AI-assisted software
 
             <Sparkles className="w-8 h-8 text-accent mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Open to Graduate Software Roles in Sydney
+              Open to Graduate and Junior Software Roles in Sydney
             </h2>
             <p className="text-text-secondary max-w-lg mx-auto mb-8 leading-relaxed">
               I am looking for graduate and junior engineering roles where I can
               contribute to real product development, learn from experienced
               engineers and continue strengthening my software-engineering
-              fundamentals across web, mobile and applied AI.
+              fundamentals in full-stack development, applied AI and cloud technologies.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link

@@ -4,14 +4,14 @@ import { AboutClient } from "./AboutClient";
 export const metadata: Metadata = {
   title: "About",
   description:
-"Australian citizen and final-year Bachelor of Information Technology student at Macquarie University, working across full-stack web, Flutter mobile and applied AI. Co-founder of Syllabus Sync, graduating November 2026.",
+    "About Leo Alavi, a Software Engineer in Sydney and Information Technology graduate from Macquarie University, working across full-stack, AI and cloud.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "About | Leo Alavi",
     description:
-      "Australian graduate software engineer in Sydney, working across full-stack web, Flutter mobile and applied AI. Co-founder of Syllabus Sync, graduating November 2026.",
+      "Software Engineer in Sydney working across full-stack, AI and cloud. Co-founder of Syllabus Sync.",
   },
 };
 

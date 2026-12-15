@@ -27,7 +27,7 @@ export function ResumeClient() {
   return (
     <div className="relative min-h-screen pt-24 pb-16">
       {/* Background */}
-      <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
         <div className="absolute top-0 left-1/4 w-80 h-80 bg-accent/3 rounded-full blur-[120px]" />
       </div>
 
@@ -68,7 +68,7 @@ export function ResumeClient() {
                     Leo Alavi
                   </h2>
                   <p className="text-lg text-accent-light font-medium mb-4">
-                    Graduate Software Engineer · Full-Stack, Mobile &amp; Applied AI
+                    Software Engineer · Full-Stack, AI &amp; Cloud
                   </p>
                   <div className="flex flex-col gap-2 text-text-secondary text-sm">
                     <div className="flex items-center gap-2">
@@ -137,16 +137,16 @@ export function ResumeClient() {
                 <h3 className="text-lg font-bold text-foreground">Overview</h3>
               </div>
               <p className="text-text-secondary leading-relaxed">
-                Final-year Bachelor of Information Technology student at
-                Macquarie University, majoring in Artificial Intelligence and
-                Web &amp; Mobile Application Development, with hands-on
-                experience across software engineering, full-stack web
-                development, Flutter mobile applications and applied AI.
-                Recently completed a Software Internship at Calumino and
-                co-founded Syllabus Sync, with experience building, debugging,
-                testing and improving real software products. Australian
-                citizen graduating in November 2026 and seeking graduate
-                software engineering and technology roles.
+                Information Technology graduate from Macquarie University, with
+                majors in Artificial Intelligence and Web &amp; Mobile Application
+                Development. Hands-on experience in software engineering,
+                full-stack web development, mobile applications and applied AI,
+                with foundational knowledge of cloud technologies. Completed a
+                Software Internship at Calumino and co-founded Syllabus Sync,
+                gaining practical experience in building, debugging, testing and
+                improving real-world software products. Australian citizen seeking
+                opportunities in software engineering, full-stack development, AI
+                and cloud technologies.
               </p>
             </section>
           </AnimatedSection>

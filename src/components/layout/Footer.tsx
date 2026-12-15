@@ -29,9 +29,9 @@ export function Footer() {
               </span>
             </div>
             <p className="text-sm text-text-secondary leading-relaxed max-w-xs">
-              Graduate Software Engineer focused on full-stack web, Flutter
-              mobile and applied AI. Australian citizen based in Sydney,
-              graduating from Macquarie University in November 2026.
+              Software Engineer working across full-stack, AI and cloud.
+              Information Technology graduate and Australian citizen based in
+              Sydney.
             </p>
             <div className="flex items-center gap-3">
               <motion.a

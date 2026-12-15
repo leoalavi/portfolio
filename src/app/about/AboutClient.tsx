@@ -38,29 +38,30 @@ export function AboutClient() {
                 Leo Alavi
               </h1>
               <p className="text-xl text-accent-light font-medium">
-                Graduate Software Engineer
+                Software Engineer
               </p>
               <p className="text-sm text-text-muted font-medium">
-Full-Stack, Mobile & Applied AI · Macquarie University
+                Full-Stack, AI &amp; Cloud
               </p>
             </div>
 
             <div className="glass-card p-6 md:p-8 space-y-4">
               <p className="text-text-secondary leading-relaxed">
-                I am a final-year Bachelor of Information Technology student at{" "}
+                I am an Information Technology graduate based in Sydney. I completed
+                a Bachelor of Information Technology at{" "}
                 <span className="text-foreground font-medium">
                   Macquarie University
-                </span>
-                , majoring in Artificial Intelligence and Web &amp; Mobile
-                Application Development, graduating in November 2026. I am an
-                Australian citizen seeking graduate software engineering and
-                technology opportunities.
+                </span>{" "}
+                in 2026, with majors in Artificial Intelligence and Web &amp; Mobile
+                Application Development. I am an Australian citizen seeking graduate
+                and junior software engineering opportunities.
               </p>
               <p className="text-text-secondary leading-relaxed">
-                I have hands-on experience across software engineering,
-                full-stack web development, Flutter mobile applications and
-                applied AI. I primarily work with TypeScript, React, Next.js,
-                Flutter, Dart, Python, Supabase and PostgreSQL.
+                My focus is full-stack and back-end development, applied AI and
+                machine learning, and web and mobile applications. I primarily work
+                with TypeScript, React, Next.js, Flutter, Dart, Python, Supabase and
+                PostgreSQL, and I have foundational knowledge of AWS and Microsoft
+                Azure.
               </p>
               <p className="text-text-secondary leading-relaxed">
                 I recently completed a{" "}
@@ -92,15 +93,6 @@ Full-Stack, Mobile & Applied AI · Macquarie University
                 for a live university event.
               </p>
               <p className="text-text-secondary leading-relaxed">
-                I am also preparing to begin a Macquarie University PACE
-                industry project with{" "}
-                <span className="text-foreground font-medium">
-                  Salesforce
-                </span>
-                , focused on exploring an AI-assisted retail experience and
-                structured product recommendation workflows.
-              </p>
-              <p className="text-text-secondary leading-relaxed">
                 I care about building software that is maintainable,
                 well-tested and useful to real people, with strong attention
                 to product quality, accessibility and reliable engineering.
@@ -113,13 +105,13 @@ Full-Stack, Mobile & Applied AI · Macquarie University
                 <MapPin size={12} /> Sydney, Australia
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
-                <GraduationCap size={12} /> Macquarie University · November 2026
+                <GraduationCap size={12} /> Macquarie University · 2026
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
                 <Globe size={12} /> Australian citizen
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent/8 border border-accent/20 text-accent text-xs font-medium">
-                <Heart size={12} /> Available for graduate roles
+                <Heart size={12} /> Open to graduate and junior roles
               </span>
             </div>
 
@@ -188,9 +180,9 @@ Full-Stack, Mobile & Applied AI · Macquarie University
 
             {/* Stats */}
             {[
-{ value: "Nov 2026", label: "Expected Graduation", color: "text-accent" },
-              { value: "Web + Mobile", label: "Primary Focus", color: "text-secondary" },
-              { value: "Applied AI", label: "Technical Interest", color: "text-warm" },
+              { value: "2026", label: "Degree Completed", color: "text-accent" },
+              { value: "Full-Stack", label: "Primary Focus", color: "text-secondary" },
+              { value: "AI + Cloud", label: "Focus Areas", color: "text-warm" },
             ].map((s) => (
               <div
                 key={s.label}

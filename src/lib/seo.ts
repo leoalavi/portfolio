@@ -106,7 +106,63 @@ const person = {
     "Cloud Computing",
   ],
   sameAs: [GITHUB_URL, LINKEDIN_URL],
+  affiliation: {
+    "@type": "Organization",
+    "@id": "https://www.syllabus-sync.app/#organization",
+    name: "Syllabus Sync",
+    url: "https://www.syllabus-sync.app",
+  },
 };
+
+// Identifiers match the ones on info.syllabus-sync.app.
+const SYLLABUS_SYNC_APP_ID = "https://www.syllabus-sync.app/#app";
+
+const ecosystemApps: Record<string, Record<string, unknown>> = {
+  "syllabus-sync": {
+    "@id": SYLLABUS_SYNC_APP_ID,
+    name: "Syllabus Sync",
+    url: "https://www.syllabus-sync.app",
+    operatingSystem: "Web",
+    sameAs: "https://info.syllabus-sync.app",
+  },
+  sylla: {
+    "@id": "https://sylla.syllabus-sync.app/#app",
+    name: "Sylla",
+    url: "https://sylla.syllabus-sync.app",
+    operatingSystem: "Web",
+    isPartOf: { "@id": SYLLABUS_SYNC_APP_ID },
+  },
+  "campus-navigation": {
+    "@id": "https://info.syllabus-sync.app/#campus-navigation",
+    name: "Campus Navigation",
+    operatingSystem: "iOS, Android",
+    sameAs: "https://github.com/leoalavi/campus-navigation",
+    isPartOf: { "@id": SYLLABUS_SYNC_APP_ID },
+  },
+};
+
+/** Structured data for the Syllabus Sync products; null for other projects. */
+export function ecosystemAppJsonLd(slug: string, description: string) {
+  const app = ecosystemApps[slug];
+  if (!app) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    applicationCategory: "EducationalApplication",
+    description,
+    creator: [
+      { "@type": "Person", "@id": PERSON_ID, name: "Leo Alavi", url: SITE_URL },
+      {
+        "@type": "Person",
+        "@id": "https://info.syllabus-sync.app/#raouf-abedini",
+        name: "Mohammad Raouf Abedini",
+        alternateName: "Raouf Abedini",
+        sameAs: "https://github.com/Raoof128",
+      },
+    ],
+    ...app,
+  };
+}
 
 export function profilePageJsonLd(path: string) {
   return {

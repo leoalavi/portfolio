@@ -74,7 +74,7 @@ export function ResumeClient() {
                     Leo Alavi
                   </h2>
                   <p className="text-lg text-accent-light font-medium mb-4">
-                    Graduate Software Engineer · Full-Stack, Applied AI &amp; Cloud
+                    Software Engineer · Full-Stack, AI &amp; Cloud
                   </p>
                   <div className="flex flex-col gap-2 text-text-secondary text-sm">
                     <div className="flex items-center gap-2">
@@ -143,7 +143,7 @@ export function ResumeClient() {
                 <h3 className="text-lg font-bold text-foreground">Overview</h3>
               </div>
               <p className="text-text-secondary leading-relaxed">
-                Graduate software engineer in Sydney working across full-stack web, mobile
+                Software engineer in Sydney working across full-stack web, mobile
                 and applied AI. Completed the requirements for a Bachelor of
                 Information Technology at Macquarie University, majoring in
                 Artificial Intelligence and Web &amp; Mobile Application

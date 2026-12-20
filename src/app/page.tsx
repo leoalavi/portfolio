@@ -92,7 +92,7 @@ export default function Home() {
                 <span className="relative rounded-full h-2 w-2 bg-success" />
               </span>
               <span className="text-xs font-medium text-text-secondary">
-                Full-Stack · Applied AI · Cloud · Sydney
+                Full-Stack · AI · Cloud · Sydney
               </span>
             </motion.div>
 
@@ -108,10 +108,10 @@ export default function Home() {
                 <span className="text-gradient">Alavi</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-text-secondary">
-                Graduate Software Engineer
+                Software Engineer
               </h2>
               <p className="text-sm sm:text-base text-text-muted font-medium">
-                Full-Stack, Applied AI &amp; Cloud
+                Full-Stack, AI &amp; Cloud
               </p>
             </motion.div>
 
@@ -146,7 +146,7 @@ export default function Home() {
               {[
                 {
                   icon: GraduationCap,
-                  text: "Macquarie University · Bachelor of IT studies completed 2026",
+                  text: "Macquarie University · IT Graduate",
                 },
                 { icon: Briefcase, text: "Software Intern at Calumino · Jul–Sep 2026" },
                 { icon: MapPin, text: "Sydney, Australia" },

@@ -341,7 +341,7 @@ No open-source licence file is currently included in this repository, so all rig
 ### `> ping --author`
 
 ```
-> Target      : Leo Alavi — Graduate Software Engineer
+> Target      : Leo Alavi — Software Engineer
 > University  : Macquarie University
 > Degree      : Bachelor of Information Technology
 > Majors      : Artificial Intelligence and Web and Mobile Application Development

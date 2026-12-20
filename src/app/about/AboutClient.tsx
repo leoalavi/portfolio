@@ -44,16 +44,16 @@ export function AboutClient() {
                 Leo Alavi
               </h1>
               <p className="text-xl text-accent-light font-medium">
-                Graduate Software Engineer
+                Software Engineer
               </p>
               <p className="text-sm text-text-muted font-medium">
-                Full-Stack, Applied AI &amp; Cloud
+                Full-Stack, AI &amp; Cloud
               </p>
             </div>
 
             <div className="glass-card p-6 md:p-8 space-y-4">
               <p className="text-text-secondary leading-relaxed">
-                I am a graduate software engineer based in Sydney. I have completed the
+                I am a software engineer based in Sydney. I have completed the
                 requirements for a Bachelor of Information Technology at{" "}
                 <span className="text-foreground font-medium">
                   Macquarie University
@@ -110,7 +110,7 @@ export function AboutClient() {
                 <MapPin size={12} /> Sydney, Australia
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
-                <GraduationCap size={12} /> Macquarie University · Studies completed 2026
+                <GraduationCap size={12} /> Macquarie University · IT Graduate
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
                 <Globe size={12} /> Australian citizen

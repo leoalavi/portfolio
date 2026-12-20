@@ -92,7 +92,7 @@ export default function Home() {
                 <span className="relative rounded-full h-2 w-2 bg-success" />
               </span>
               <span className="text-xs font-medium text-text-secondary">
-                Open to graduate and junior roles · Australian citizen · Sydney
+                Software Engineer · Australian citizen · Sydney
               </span>
             </motion.div>
 
@@ -111,7 +111,7 @@ export default function Home() {
                 Software Engineer
               </h2>
               <p className="text-sm sm:text-base text-text-muted font-medium">
-                Full-Stack, AI &amp; Cloud
+                Full-Stack, Applied AI &amp; Cloud
               </p>
             </motion.div>
 
@@ -122,12 +122,12 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-lg text-text-secondary leading-relaxed max-w-xl mb-6"
             >
-              Information Technology graduate from{" "}
+              I build reliable web, mobile and AI-assisted software. I studied
+              Information Technology at{" "}
               <span className="text-foreground font-medium">
                 Macquarie University
               </span>
-              , building reliable web, mobile and AI-assisted software. Completed
-              a Software Internship at{" "}
+              , completed a software internship at{" "}
               <span className="text-foreground font-medium">Calumino</span> and
               co-founded{" "}
               <span className="text-foreground font-medium">
@@ -146,7 +146,7 @@ export default function Home() {
               {[
                 {
                   icon: GraduationCap,
-                  text: "Macquarie University · Bachelor of Information Technology · 2026",
+                  text: "Macquarie University · Bachelor of IT studies completed 2026",
                 },
                 { icon: Briefcase, text: "Software Intern at Calumino · Jul–Sep 2026" },
                 { icon: MapPin, text: "Sydney, Australia" },
@@ -446,13 +446,12 @@ export default function Home() {
 
             <Sparkles className="w-8 h-8 text-accent mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Open to Graduate and Junior Software Roles in Sydney
+              Get in Touch About Software Engineering
             </h2>
             <p className="text-text-secondary max-w-lg mx-auto mb-8 leading-relaxed">
-              I am looking for graduate and junior engineering roles where I can
-              contribute to real product development, learn from experienced
-              engineers and continue strengthening my software-engineering
-              fundamentals in full-stack development, applied AI and cloud technologies.
+              I build full-stack web, mobile and applied AI software, and I am
+              always glad to talk about engineering, Syllabus Sync or any of the
+              projects here.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link
@@ -469,8 +468,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="relative mt-6 text-xs text-text-muted">
-              Australian citizen · Available for Sydney-based on-site, hybrid and
-              remote opportunities
+              Australian citizen · Based in Sydney
             </p>
           </div>
         </section>

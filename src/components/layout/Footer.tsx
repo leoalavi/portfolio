@@ -29,9 +29,8 @@ export function Footer() {
               </span>
             </div>
             <p className="text-sm text-text-secondary leading-relaxed max-w-xs">
-              Software Engineer working across full-stack, AI and cloud.
-              Information Technology graduate and Australian citizen based in
-              Sydney.
+              Software Engineer working across full-stack, applied AI and cloud.
+              Australian citizen based in Sydney.
             </p>
             <div className="flex items-center gap-3">
               <motion.a

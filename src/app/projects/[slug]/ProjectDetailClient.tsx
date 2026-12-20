@@ -212,6 +212,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
                 </ul>
               </div>
             )}
+            {cs?.limitations && <SubSection title="Limitations" text={cs.limitations} />}
             {cs?.nextSteps && (
               <SubSection title={cs.nextStepsLabel ?? "Future Direction"} text={cs.nextSteps} />
             )}

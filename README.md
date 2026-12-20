@@ -35,7 +35,7 @@ The website presents my software-engineering experience, technical projects, edu
 
 ## Overview
 
-This portfolio was built to present my technical work in a clear, accessible and professional way for graduate and junior software-engineering opportunities.
+This portfolio was built to present my technical work in a clear, accessible and professional way as evidence of practical software engineering.
 
 It includes:
 - full-stack web projects built with Next.js, React, TypeScript, Supabase and PostgreSQL
@@ -77,7 +77,7 @@ It includes:
 | Page | Description |
 | :--- | :--- |
 | **Home** | Software engineer introduction, technology overview, featured projects, focus areas, skills and contact call to action |
-| **About** | Professional summary, technical focus, experience, education and availability for graduate roles |
+| **About** | Professional summary, technical focus, experience, and education |
 | **Projects** | Project gallery covering full-stack web, Flutter mobile and applied AI work, with live demos and source links where available |
 | **Resume** | Web-based resume with professional summary, skills, projects, experience, education and downloadable PDF |
 | **Contact** | Email, LinkedIn, GitHub and location information |
@@ -308,12 +308,12 @@ A Flutter event navigation app co-developed with Mohammad Raouf Abedini and laun
 
 ### 5. Salesforce AI Retail Agent
 
-Upcoming Macquarie University PACE industry project with Salesforce, focused on exploring an AI-assisted retail experience for product recommendations, customer requirements and related retail workflows. Development has not started.
+A six-person Macquarie University capstone (COMP3850 PACE) with Salesforce as industry partner, delivered as a working prototype. The source repository is private.
 
 | | |
 | :--- | :--- |
-| **Stack** | Salesforce PACE · Retail Domain · Planned: LLM Integration |
-| **Status** | Upcoming industry project |
+| **Stack** | Python · FastAPI · React · Supabase · LLM integration · pytest |
+| **Status** | Team prototype |
 
 ### 6. CIFAR-10 Image Classification - PyTorch Benchmark
 
@@ -348,7 +348,7 @@ No open-source licence file is currently included in this repository, so all rig
 > Completed   : 2026
 > Location    : Sydney, Australia
 > Citizenship : Australian citizen
-> Status      : [●] ONLINE — open to graduate and junior software-engineering opportunities
+> Status      : [●] ONLINE
 ```
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=0a0a0f)](https://www.linkedin.com/in/leo-alavi/)

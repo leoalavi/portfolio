@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, MapPin, GraduationCap, Heart, Globe } from "lucide-react";
+import { Mail, MapPin, GraduationCap, Globe } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/Icons";
 import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer } from "@/lib/utils";
@@ -47,20 +47,19 @@ export function AboutClient() {
                 Software Engineer
               </p>
               <p className="text-sm text-text-muted font-medium">
-                Full-Stack, AI &amp; Cloud
+                Full-Stack, Applied AI &amp; Cloud
               </p>
             </div>
 
             <div className="glass-card p-6 md:p-8 space-y-4">
               <p className="text-text-secondary leading-relaxed">
-                I am an Information Technology graduate based in Sydney. I completed
-                a Bachelor of Information Technology at{" "}
+                I am a software engineer based in Sydney. I have completed the
+                requirements for a Bachelor of Information Technology at{" "}
                 <span className="text-foreground font-medium">
                   Macquarie University
-                </span>{" "}
-                in 2026, with majors in Artificial Intelligence and Web &amp; Mobile
-                Application Development. I am an Australian citizen seeking graduate
-                and junior software engineering opportunities.
+                </span>
+                , with majors in Artificial Intelligence and Web &amp; Mobile
+                Application Development.
               </p>
               <p className="text-text-secondary leading-relaxed">
                 My focus is full-stack and back-end development, applied AI and
@@ -111,13 +110,10 @@ export function AboutClient() {
                 <MapPin size={12} /> Sydney, Australia
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
-                <GraduationCap size={12} /> Macquarie University · 2026
+                <GraduationCap size={12} /> Macquarie University · Studies completed 2026
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
                 <Globe size={12} /> Australian citizen
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent/8 border border-accent/20 text-accent text-xs font-medium">
-                <Heart size={12} /> Open to graduate and junior roles
               </span>
             </div>
 

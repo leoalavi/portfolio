@@ -21,7 +21,13 @@ import { experiences, education, skillGroups, projects } from "@/lib/data";
 import { SITE_URL } from "@/lib/constants";
 
 /** Curated project selection and order for the resume, independent of the main portfolio grid order */
-const resumeProjectOrder = ["astronomy-open-night", "sylla", "campus-navigation"];
+const resumeProjectOrder = [
+  "astronomy-open-night",
+  "sylla",
+  "salesforce-ai-retail-agent",
+  "campus-navigation",
+  "cifar-10-image-classification",
+];
 
 export function ResumeClient() {
   return (
@@ -68,7 +74,7 @@ export function ResumeClient() {
                     Leo Alavi
                   </h2>
                   <p className="text-lg text-accent-light font-medium mb-4">
-                    Software Engineer · Full-Stack, AI &amp; Cloud
+                    Software Engineer · Full-Stack, Applied AI &amp; Cloud
                   </p>
                   <div className="flex flex-col gap-2 text-text-secondary text-sm">
                     <div className="flex items-center gap-2">
@@ -137,16 +143,14 @@ export function ResumeClient() {
                 <h3 className="text-lg font-bold text-foreground">Overview</h3>
               </div>
               <p className="text-text-secondary leading-relaxed">
-                Information Technology graduate from Macquarie University, with
-                majors in Artificial Intelligence and Web &amp; Mobile Application
-                Development. Hands-on experience in software engineering,
-                full-stack web development, mobile applications and applied AI,
-                with foundational knowledge of cloud technologies. Completed a
-                Software Internship at Calumino and co-founded Syllabus Sync,
-                gaining practical experience in building, debugging, testing and
-                improving real-world software products. Australian citizen seeking
-                opportunities in software engineering, full-stack development, AI
-                and cloud technologies.
+                Software engineer in Sydney working across full-stack web, mobile
+                and applied AI. Completed the requirements for a Bachelor of
+                Information Technology at Macquarie University, majoring in
+                Artificial Intelligence and Web &amp; Mobile Application
+                Development. Experience includes a software internship at
+                Calumino, paid web development at SBR Group and co-founding
+                Syllabus Sync. Foundational knowledge of AWS and Microsoft
+                Azure. Australian citizen.
               </p>
             </section>
           </AnimatedSection>

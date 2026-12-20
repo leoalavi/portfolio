@@ -6,7 +6,7 @@ import { AboutClient } from "./AboutClient";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "About Leo Alavi, a Software Engineer in Sydney and Information Technology graduate from Macquarie University, working across full-stack, AI and cloud.",
+    "About Leo Alavi, a Software Engineer in Sydney who studied Information Technology at Macquarie University, working across full-stack, applied AI and cloud.",
   path: "/about",
 });
 

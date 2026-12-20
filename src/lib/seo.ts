@@ -7,9 +7,9 @@ import {
   SITE_URL,
 } from "@/lib/constants";
 
-export const SITE_TITLE = "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud";
+export const SITE_TITLE = "Leo Alavi | Software Engineer | Full-Stack, Applied AI & Cloud";
 export const SITE_DESCRIPTION =
-  "Leo Alavi is a Software Engineer in Sydney working across full-stack, AI and cloud technologies. Information Technology graduate from Macquarie University.";
+  "Leo Alavi is a Software Engineer in Sydney working across full-stack, applied AI and cloud technologies. Studied Information Technology at Macquarie University.";
 
 export const PROFILE_IMAGE = "/leo-alavi.webp";
 export const PROFILE_IMAGE_WIDTH = 444;

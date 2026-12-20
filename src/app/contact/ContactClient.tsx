@@ -24,9 +24,7 @@ export function ContactClient() {
               Let&apos;s <span className="text-gradient">Connect</span>
             </h1>
             <p className="text-text-secondary max-w-md mx-auto">
-              Open to graduate and early-career software roles in Sydney.
-              Email is the fastest way to reach me and I usually reply within
-              24 hours.
+              Email is the fastest way to reach me.
             </p>
           </div>
         </AnimatedSection>

@@ -36,7 +36,6 @@ export const metadata: Metadata = {
     "Cloud Technologies",
     "Mobile Development",
     "Python",
-    "Information Technology Graduate",
     "Next.js",
     "React",
     "TypeScript",

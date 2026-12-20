@@ -44,7 +44,7 @@ export function AboutClient() {
                 Leo Alavi
               </h1>
               <p className="text-xl text-accent-light font-medium">
-                Software Engineer
+                Graduate Software Engineer
               </p>
               <p className="text-sm text-text-muted font-medium">
                 Full-Stack, Applied AI &amp; Cloud
@@ -53,7 +53,7 @@ export function AboutClient() {
 
             <div className="glass-card p-6 md:p-8 space-y-4">
               <p className="text-text-secondary leading-relaxed">
-                I am a software engineer based in Sydney. I have completed the
+                I am a graduate software engineer based in Sydney. I have completed the
                 requirements for a Bachelor of Information Technology at{" "}
                 <span className="text-foreground font-medium">
                   Macquarie University

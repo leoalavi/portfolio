@@ -5,7 +5,7 @@ import { ResumeClient } from "./ResumeClient";
 export const metadata: Metadata = pageMetadata({
   title: "Resume",
   description:
-    "Resume of Leo Alavi, Software Engineer: full-stack, applied AI and cloud. Information Technology, Macquarie University.",
+    "Resume of Leo Alavi, Graduate Software Engineer: full-stack, applied AI and cloud. Information Technology, Macquarie University.",
   path: "/resume",
 });
 

@@ -7,9 +7,9 @@ import {
   SITE_URL,
 } from "@/lib/constants";
 
-export const SITE_TITLE = "Leo Alavi | Software Engineer | Full-Stack, Applied AI & Cloud";
+export const SITE_TITLE = "Leo Alavi | Graduate Software Engineer in Sydney";
 export const SITE_DESCRIPTION =
-  "Leo Alavi is a Software Engineer in Sydney working across full-stack, applied AI and cloud technologies. Studied Information Technology at Macquarie University.";
+  "Leo Alavi is a Graduate Software Engineer in Sydney working across full-stack, applied AI and cloud technologies. Studied Information Technology at Macquarie University.";
 
 export const PROFILE_IMAGE = "/leo-alavi.webp";
 export const PROFILE_IMAGE_WIDTH = 444;
@@ -18,7 +18,7 @@ export const PROFILE_IMAGE_HEIGHT = 517;
 // and do not all accept WebP.
 export const SOCIAL_IMAGE = "/leo-alavi.jpg";
 export const PROFILE_IMAGE_ALT =
-  "Leo Alavi – Software Engineer in Sydney, Australia";
+  "Leo Alavi – Graduate Software Engineer in Sydney, Australia";
 
 const PERSON_ID = `${SITE_URL}/#person`;
 
@@ -78,7 +78,7 @@ const person = {
   url: SITE_URL,
   image: [`${SITE_URL}${PROFILE_IMAGE}`, `${SITE_URL}${SOCIAL_IMAGE}`],
   description: SITE_DESCRIPTION,
-  jobTitle: "Software Engineer",
+  jobTitle: "Graduate Software Engineer",
   email: `mailto:${CONTACT_EMAIL}`,
   address: {
     "@type": "PostalAddress",
@@ -168,7 +168,9 @@ export function profilePageJsonLd(path: string) {
   return {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
+    "@id": `${SITE_URL}${path}#profilepage`,
     url: `${SITE_URL}${path}`,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
     mainEntity: person,
   };
 }

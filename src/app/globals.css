@@ -34,7 +34,7 @@
   /* Text tokens */
   --text-primary: #e8e8ed;
   --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
+  --text-muted: #7e8695;
 
   /* Border */
   --border-subtle: rgba(255, 255, 255, 0.06);
@@ -90,7 +90,7 @@
 
     --text-primary: #1a1a2e;
     --text-secondary: #4b5563;
-    --text-muted: #94a3b8;
+    --text-muted: #64748b;
 
     --border-subtle: rgba(0, 0, 0, 0.06);
     --border-default: rgba(0, 0, 0, 0.12);

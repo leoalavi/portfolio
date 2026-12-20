@@ -92,7 +92,7 @@ export default function Home() {
                 <span className="relative rounded-full h-2 w-2 bg-success" />
               </span>
               <span className="text-xs font-medium text-text-secondary">
-                Software Engineer · Australian citizen · Sydney
+                Full-Stack · Applied AI · Cloud · Sydney
               </span>
             </motion.div>
 
@@ -108,7 +108,7 @@ export default function Home() {
                 <span className="text-gradient">Alavi</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-text-secondary">
-                Software Engineer
+                Graduate Software Engineer
               </h2>
               <p className="text-sm sm:text-base text-text-muted font-medium">
                 Full-Stack, Applied AI &amp; Cloud

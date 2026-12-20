@@ -36,8 +36,8 @@ export function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2.5 group" aria-label="Home">
-          <div className="w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 group-hover:border-accent/40 transition-all duration-300">
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <div aria-hidden="true" className="w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 group-hover:border-accent/40 transition-all duration-300">
             <span className="text-accent font-bold text-sm">L</span>
           </div>
           <span className="font-semibold text-foreground group-hover:text-accent transition-colors duration-300 text-sm tracking-tight">

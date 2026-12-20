@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Leo Alavi",
   },
   keywords: [
+    "Graduate Software Engineer",
     "Software Engineer",
     "Full-Stack Developer",
     "Artificial Intelligence",

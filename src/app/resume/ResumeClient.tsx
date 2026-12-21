@@ -140,17 +140,19 @@ export function ResumeClient() {
                 <div className="w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center">
                   <Users size={16} className="text-accent" />
                 </div>
-                <h3 className="text-lg font-bold text-foreground">Overview</h3>
+                <h3 className="text-lg font-bold text-foreground">Profile</h3>
               </div>
               <p className="text-text-secondary leading-relaxed">
-                Software engineer in Sydney working across full-stack web, mobile
-                and applied AI. Completed the requirements for a Bachelor of
-                Information Technology at Macquarie University, majoring in
-                Artificial Intelligence and Web &amp; Mobile Application
-                Development. Experience includes a software internship at
-                Calumino, paid web development at SBR Group and co-founding
-                Syllabus Sync. Foundational knowledge of AWS and Microsoft
-                Azure. Australian citizen.
+                Australian citizen and software engineer based in Sydney, with
+                hands-on experience in full-stack development, mobile
+                applications and applied AI. Completed the requirements for a
+                Bachelor of Information Technology at Macquarie University,
+                majoring in Artificial Intelligence and Web &amp; Mobile
+                Application Development. Professional experience includes a
+                software engineering internship at Calumino, paid web
+                development at SBR Group and co-founding Syllabus Sync. Skilled
+                in software development, debugging and automated testing, with
+                foundational knowledge of AWS and Microsoft Azure.
               </p>
             </section>
           </AnimatedSection>
@@ -162,7 +164,7 @@ export function ResumeClient() {
                 <div className="w-8 h-8 rounded-lg bg-secondary/10 border border-secondary/20 flex items-center justify-center">
                   <Code2 size={16} className="text-secondary" />
                 </div>
-                <h3 className="text-lg font-bold text-foreground">Skills</h3>
+                <h3 className="text-lg font-bold text-foreground">Technical Skills</h3>
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 {skillGroups.map((group) => (
@@ -186,6 +188,76 @@ export function ResumeClient() {
             </section>
           </AnimatedSection>
 
+          {/* Technical Experience */}
+          <AnimatedSection variants={fadeInUp}>
+            <section className="space-y-4">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-8 h-8 rounded-lg bg-warm/10 border border-warm/20 flex items-center justify-center">
+                  <Briefcase size={16} className="text-warm" />
+                </div>
+                <h3 className="text-lg font-bold text-foreground">Professional Experience</h3>
+              </div>
+              <div className="space-y-4">
+                {experiences.filter((e) => e.type === "technical").map((exp) => (
+                  <div key={`${exp.company}-${exp.title}`} className="glass-card p-5">
+                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
+                      <div>
+                        <h4 className="font-semibold text-foreground">{exp.title}</h4>
+                        <p className="text-sm text-accent-light">{exp.company}</p>
+                        {exp.note && (
+                          <p className="text-xs text-text-muted mt-0.5">{exp.note}</p>
+                        )}
+                      </div>
+                      <span className="text-xs text-text-muted">{exp.period}</span>
+                    </div>
+                    <ul className="space-y-1.5 mt-2">
+                      {exp.description.map((d) => (
+                        <li key={d} className="flex items-start gap-2 text-sm text-text-secondary">
+                          <span className="text-accent mt-1 shrink-0">▸</span>
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
+                    {exp.links && (
+                      <div className="flex gap-3 mt-3">
+                        {exp.links.demo && (
+                          <a
+                            href={exp.links.demo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
+                          >
+                            <ExternalLink size={12} /> {exp.links.demoLabel ?? "Website"}
+                          </a>
+                        )}
+                        {exp.links.info && (
+                          <a
+                            href={exp.links.info}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
+                          >
+                            <ExternalLink size={12} /> {exp.links.infoLabel ?? "Project Info"}
+                          </a>
+                        )}
+                        {exp.links.repo && (
+                          <a
+                            href={exp.links.repo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
+                          >
+                            <GithubIcon size={12} /> {exp.links.repoLabel ?? "GitHub"}
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </section>
+          </AnimatedSection>
+
           {/* Projects */}
           <AnimatedSection variants={fadeInUp}>
             <section className="space-y-4">
@@ -193,7 +265,7 @@ export function ResumeClient() {
                 <div className="w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center">
                   <Code2 size={16} className="text-accent" />
                 </div>
-                <h3 className="text-lg font-bold text-foreground">Projects</h3>
+                <h3 className="text-lg font-bold text-foreground">Selected Projects</h3>
               </div>
               <div className="space-y-4">
                 {resumeProjectOrder
@@ -272,76 +344,6 @@ export function ResumeClient() {
                         </a>
                       )}
                     </div>
-                  </div>
-                ))}
-              </div>
-            </section>
-          </AnimatedSection>
-
-          {/* Technical Experience */}
-          <AnimatedSection variants={fadeInUp}>
-            <section className="space-y-4">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-8 h-8 rounded-lg bg-warm/10 border border-warm/20 flex items-center justify-center">
-                  <Briefcase size={16} className="text-warm" />
-                </div>
-                <h3 className="text-lg font-bold text-foreground">Technical Experience</h3>
-              </div>
-              <div className="space-y-4">
-                {experiences.filter((e) => e.type === "technical").map((exp) => (
-                  <div key={`${exp.company}-${exp.title}`} className="glass-card p-5">
-                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                      <div>
-                        <h4 className="font-semibold text-foreground">{exp.title}</h4>
-                        <p className="text-sm text-accent-light">{exp.company}</p>
-                        {exp.note && (
-                          <p className="text-xs text-text-muted mt-0.5">{exp.note}</p>
-                        )}
-                      </div>
-                      <span className="text-xs text-text-muted">{exp.period}</span>
-                    </div>
-                    <ul className="space-y-1.5 mt-2">
-                      {exp.description.map((d) => (
-                        <li key={d} className="flex items-start gap-2 text-sm text-text-secondary">
-                          <span className="text-accent mt-1 shrink-0">▸</span>
-                          {d}
-                        </li>
-                      ))}
-                    </ul>
-                    {exp.links && (
-                      <div className="flex gap-3 mt-3">
-                        {exp.links.demo && (
-                          <a
-                            href={exp.links.demo}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                          >
-                            <ExternalLink size={12} /> {exp.links.demoLabel ?? "Website"}
-                          </a>
-                        )}
-                        {exp.links.info && (
-                          <a
-                            href={exp.links.info}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                          >
-                            <ExternalLink size={12} /> {exp.links.infoLabel ?? "Project Info"}
-                          </a>
-                        )}
-                        {exp.links.repo && (
-                          <a
-                            href={exp.links.repo}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                          >
-                            <GithubIcon size={12} /> {exp.links.repoLabel ?? "GitHub"}
-                          </a>
-                        )}
-                      </div>
-                    )}
                   </div>
                 ))}
               </div>

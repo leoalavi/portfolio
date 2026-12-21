@@ -232,7 +232,7 @@ export const projects: Record<string, Project> = {
   },
   "salesforce-ai-retail-agent": {
     slug: "salesforce-ai-retail-agent",
-    title: "Salesforce AI Shopping Agent: University Team Project",
+    title: "Salesforce AI Shopping Agent – Industry Capstone Project",
     category: "Applied AI Product",
     status: "Team Prototype",
     year: "August 2026 – November 2026",
@@ -311,10 +311,10 @@ export const experiences: Experience[] = [
     period: "July 2026 – September 2026",
     type: "technical",
     description: [
-      "Contributed to internal software tools and computer vision review workflows, implementing features, debugging issues and validating changes in an established codebase.",
+      "Contributed to internal software tools and computer vision review workflows, implementing features, resolving issues and validating changes within an established engineering codebase.",
       "Developed and maintained Python-based tooling supporting internal review, annotation and computer vision workflows.",
-      "Investigated issues across application code and runtime environments.",
-      "Collaborated with engineers through code reviews, technical discussions, testing and iterative development.",
+      "Diagnosed inconsistent review-tool behaviour by tracing the issue to an outdated backend process serving a stale API version.",
+      "Collaborated with engineers through code reviews, technical discussions, automated testing and iterative development.",
     ],
   },
   {
@@ -332,10 +332,9 @@ export const experiences: Experience[] = [
       repoLabel: "GitHub",
     },
     description: [
-      "Co-founded and co-developed Syllabus Sync, a full-stack student productivity platform with connected AI-assisted study functionality through Sylla.",
-      "Contribute to frontend development, authentication, responsive design, accessibility and automated testing using Next.js, TypeScript and Supabase.",
-      "Built the destination deep-link handoff to the Campus Navigation companion app (implemented; not yet enabled in production).",
-      "Participate in customer discovery, product validation, mentoring and founder development through the Macquarie University Incubator and EDUCATE accelerator.",
+      "Co-founded and co-develop a full-stack student platform for academic planning, with Sylla as its AI-assisted study layer.",
+      "Develop frontend features, authentication, responsive interfaces, accessibility improvements and automated tests using Next.js, TypeScript and Supabase.",
+      "Implemented destination-based deep linking between Syllabus Sync and its Campus Navigation companion app, with production activation pending.",
     ],
   },
   {
@@ -383,7 +382,7 @@ export const education: Education[] = [
     institution: "Macquarie University",
     period: "July 2023 – December 2026",
     details: [
-      "Majors: Artificial Intelligence · Web and Mobile Application Development",
+      "Majors: Artificial Intelligence and Web & Mobile Application Development",
       "WAM: 76/100 (Distinction)",
       "Course requirements completed; conferral pending.",
       "Relevant coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.",
@@ -394,7 +393,7 @@ export const education: Education[] = [
     institution: "TAFE NSW",
     period: "July 2022 – July 2023",
     details: [
-      "Practical training included HTML, CSS, JavaScript, PHP, MySQL, responsive design and database-driven application development.",
+      "Practical training in HTML, CSS, JavaScript, PHP, MySQL, responsive design and database-driven application development.",
     ],
   },
 ];
@@ -406,31 +405,31 @@ export interface SkillGroup {
 
 export const skillGroups: SkillGroup[] = [
   {
-    label: "Languages",
+    label: "Programming Languages",
     skills: ["TypeScript", "JavaScript", "Python", "Dart", "Java", "SQL"],
+  },
+  {
+    label: "Frontend & Mobile",
+    skills: ["React", "Next.js", "Flutter", "Tailwind CSS", "Responsive Design", "Accessibility", "Deep Linking"],
   },
   {
     label: "Backend & APIs",
     skills: ["Node.js", "Next.js Route Handlers", "FastAPI", "REST APIs", "Authentication"],
   },
   {
-    label: "Web & Mobile",
-    skills: ["React", "Next.js", "Tailwind CSS", "Flutter", "Responsive Design", "Accessibility", "Deep Linking"],
+    label: "Databases & Security",
+    skills: ["PostgreSQL", "Supabase", "Row-Level Security (RLS)"],
   },
   {
-    label: "Applied AI & ML",
+    label: "AI & Machine Learning",
     skills: ["LLM Integration", "Vercel AI SDK", "PyTorch", "Computer Vision", "Transfer Learning", "Model Evaluation", "Grad-CAM"],
   },
   {
+    label: "Testing & Software Quality",
+    skills: ["Vitest", "Playwright", "pytest", "Flutter Testing", "Debugging"],
+  },
+  {
     label: "Cloud & DevOps",
-    skills: ["Git", "GitHub Actions", "CI/CD", "Cloudflare Workers", "AWS (Foundational)", "Microsoft Azure (Foundational)"],
-  },
-  {
-    label: "Quality & Security",
-    skills: ["Vitest", "Playwright", "pytest", "Flutter Testing", "Row-Level Security"],
-  },
-  {
-    label: "Databases",
-    skills: ["PostgreSQL", "Supabase"],
+    skills: ["Git", "GitHub", "GitHub Actions", "CI/CD", "Vercel", "Cloudflare Workers", "AWS (Foundational)", "Microsoft Azure (Foundational)"],
   },
 ];

@@ -350,42 +350,6 @@ export function ResumeClient() {
             </section>
           </AnimatedSection>
 
-          {/* Customer Experience */}
-          <AnimatedSection variants={fadeInUp}>
-            <section className="space-y-4">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-8 h-8 rounded-lg bg-warm/10 border border-warm/20 flex items-center justify-center">
-                  <Users size={16} className="text-warm" />
-                </div>
-                <h3 className="text-lg font-bold text-foreground">Additional Experience</h3>
-              </div>
-              <div className="space-y-4">
-                {experiences.filter((e) => e.type === "customer").map((exp) => (
-                  <div key={`${exp.company}-${exp.title}`} className="glass-card p-5">
-                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                      <div>
-                        <h4 className="font-semibold text-foreground">{exp.title}</h4>
-                        <p className="text-sm text-accent-light">{exp.company}</p>
-                        {exp.note && (
-                          <p className="text-xs text-text-muted mt-0.5">{exp.note}</p>
-                        )}
-                      </div>
-                      <span className="text-xs text-text-muted">{exp.period}</span>
-                    </div>
-                    <ul className="space-y-1.5 mt-2">
-                      {exp.description.slice(0, 1).map((d) => (
-                        <li key={d} className="flex items-start gap-2 text-sm text-text-secondary">
-                          <span className="text-accent mt-1 shrink-0">▸</span>
-                          {d}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </section>
-          </AnimatedSection>
-
           {/* Education */}
           <AnimatedSection variants={fadeInUp}>
             <section className="space-y-4 pb-8">

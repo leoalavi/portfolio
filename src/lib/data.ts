@@ -158,7 +158,7 @@ export const projects: Record<string, Project> = {
     title: "Campus Navigation – Flutter Campus Navigation App",
     category: "Mobile Development",
     status: "In Development",
-    year: "March 2026 – Present",
+    year: "August 2026 – Present",
     description:
       "Building a Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations. Includes a deep-link handoff for destinations sent from Syllabus Sync, with a mobile-first, accessibility-focused interface and automated Flutter testing.",
     tags: [

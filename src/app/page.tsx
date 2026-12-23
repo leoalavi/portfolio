@@ -170,7 +170,7 @@ export default function Home() {
             >
               <Link
                 href="/projects"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-accent hover:bg-accent/90 text-white text-sm font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-accent/25 hover:shadow-xl hover:shadow-accent/30"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-accent-solid hover:bg-accent-solid/90 text-white text-sm font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-accent/25 hover:shadow-xl hover:shadow-accent/30"
               >
                 View Projects <ArrowRight size={16} />
               </Link>
@@ -456,7 +456,7 @@ export default function Home() {
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-accent hover:bg-accent/90 text-white text-sm font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-accent/25"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-accent-solid hover:bg-accent-solid/90 text-white text-sm font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-accent/25"
               >
                 Get in Touch <ArrowRight size={16} />
               </Link>

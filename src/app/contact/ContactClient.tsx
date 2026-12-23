@@ -88,7 +88,7 @@ export function ContactClient() {
             </div>
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-accent hover:bg-accent/90 text-white text-sm font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-accent/25 hover:shadow-xl hover:shadow-accent/30"
+              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-accent-solid hover:bg-accent-solid/90 text-white text-sm font-semibold rounded-xl transition-all duration-300 shadow-lg shadow-accent/25 hover:shadow-xl hover:shadow-accent/30"
             >
               <Send size={16} /> Send Message
             </button>

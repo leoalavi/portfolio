@@ -146,7 +146,7 @@ export function AboutClient() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-accent hover:bg-accent/90 text-white text-sm font-semibold rounded-xl transition-all shadow-lg shadow-accent/25"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-accent-solid hover:bg-accent-solid/90 text-white text-sm font-semibold rounded-xl transition-all shadow-lg shadow-accent/25"
               >
                 Let&apos;s Connect
               </Link>

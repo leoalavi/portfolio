@@ -15,7 +15,8 @@
   --color-surface-3: #24243a;
 
   /* Primary — electric violet-blue */
-  --color-accent: #7c3aed;
+  --color-accent: #9b70f7;
+  --color-accent-solid: #7c3aed; /* behind white text */
   --color-accent-light: #a78bfa;
   --color-accent-dim: rgba(124, 58, 237, 0.12);
   --color-accent-glow: rgba(124, 58, 237, 0.25);
@@ -76,11 +77,12 @@
     --color-surface-3: #d1d5db;
 
     --color-accent: #6d28d9;
+    --color-accent-solid: #6d28d9;
     --color-accent-light: #7c3aed;
     --color-accent-dim: rgba(109, 40, 217, 0.08);
     --color-accent-glow: rgba(109, 40, 217, 0.15);
 
-    --color-secondary: #0284c7;
+    --color-secondary: #0369a1;
     --color-secondary-dim: rgba(2, 132, 199, 0.08);
 
     --color-warm: #d97706;
@@ -124,6 +126,7 @@
   --color-surface-3: var(--color-surface-3);
 
   --color-accent: var(--color-accent);
+  --color-accent-solid: var(--color-accent-solid);
   --color-accent-light: var(--color-accent-light);
   --color-secondary: var(--color-secondary);
   --color-warm: var(--color-warm);

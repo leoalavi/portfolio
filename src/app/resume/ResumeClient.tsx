@@ -50,7 +50,7 @@ export function ResumeClient() {
             <a
               href="/Leo_Resume.pdf"
               download
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent hover:bg-accent/90 text-white text-sm font-semibold rounded-xl transition-all shadow-lg shadow-accent/25"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent-solid hover:bg-accent-solid/90 text-white text-sm font-semibold rounded-xl transition-all shadow-lg shadow-accent/25"
             >
               <Download size={16} /> Download PDF
             </a>

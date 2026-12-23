@@ -1,0 +1,10 @@
+# Cloudflare serves static files before the Worker, so the headers in
+# next.config.ts never reach them. Not applied to pages.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

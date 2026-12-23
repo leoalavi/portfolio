@@ -28,7 +28,6 @@
     "enabled": true,
   },
 
-  // Reachable on workers.dev until www.leoalavi.dev is switched from Vercel.
   // www.leoalavi.dev is served through this route (added 9 Dec 2026 when the
   // site moved off Vercel). leoalavi.dev, pouyaalavi.dev and www.pouyaalavi.dev
   // redirect here with Cloudflare Redirect Rules in their own zones.

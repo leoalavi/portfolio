@@ -17,16 +17,16 @@ import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { fadeInUp, staggerContainer } from "@/lib/utils";
 import { motion } from "framer-motion";
 import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL, PHONE } from "@/lib/constants";
-import { experiences, education, skillGroups, projects } from "@/lib/data";
+import { cifar10ResumeEntry, experiences, education, skillGroups, projects } from "@/lib/data";
 import { SITE_URL } from "@/lib/constants";
 
 /** Curated project selection and order for the resume, independent of the main portfolio grid order */
-const resumeProjectOrder = [
-  "astronomy-open-night",
-  "sylla",
-  "salesforce-ai-retail-agent",
-  "campus-navigation",
-  "cifar-10-image-classification",
+const resumeProjects = [
+  projects["astronomy-open-night"],
+  projects["sylla"],
+  projects["salesforce-ai-retail-agent"],
+  projects["campus-navigation"],
+  cifar10ResumeEntry,
 ];
 
 export function ResumeClient() {
@@ -268,8 +268,7 @@ export function ResumeClient() {
                 <h3 className="text-lg font-bold text-foreground">Selected Projects</h3>
               </div>
               <div className="space-y-4">
-                {resumeProjectOrder
-                  .map((slug) => projects[slug])
+                {resumeProjects
                   .filter((p) => !p.resumeHide)
                   .map((project) => (
                   <div key={project.slug} className="glass-card p-6">

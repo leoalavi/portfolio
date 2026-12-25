@@ -315,14 +315,24 @@ A six-person Macquarie University capstone (COMP3850 PACE) with Salesforce as in
 | **Stack** | Python · FastAPI · React · Supabase · LLM integration · pytest |
 | **Status** | Team prototype |
 
-### 6. CIFAR-10 Image Classification - PyTorch Benchmark
+### 6. VisionBench - Computer Vision Benchmark
 
-An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18. ResNet-18 achieved 87.48% test accuracy, with Grad-CAM interpretability, INT8 quantisation, CLI inference and a live Gradio demo.
+A PyTorch benchmark comparing DINOv2, SigLIP 2, ConvNeXt and ResNet-18 on accuracy, speed, memory and licensing. A linear probe on DINOv2 ViT-S/14 reached 97.47% on the 10,000-image CIFAR-10 test set (single run), compared with 87.48% for the original ResNet-18. 177 automated tests pass in CI. The public demo includes the original and modern models.
 
 | | |
 | :--- | :--- |
-| **Stack** | Python · PyTorch · torchvision · Gradio · Hugging Face Spaces |
-| **Links** | [Live Demo](https://cifar10.leoalavi.dev) · [Source](https://github.com/leoalavi/VisionBench) |
+| **Stack** | Python · PyTorch · Transformers · torchvision · Gradio · pytest |
+| **Links** | [Live Demo](https://visionbench.leoalavi.dev) · [Source](https://github.com/leoalavi/VisionBench) |
+
+### 7. KnowledgeFlow - Document Processing Service
+
+An event-driven service that turns PDF and text documents into text chunks with page references for AI applications. Local development is complete and tested against emulators of the AWS services. It has not been deployed to AWS.
+
+| | |
+| :--- | :--- |
+| **Stack** | Python · FastAPI · Pydantic · Docker · S3, SQS and DynamoDB APIs · pytest |
+| **Status** | Local build complete, AWS deployment planned for 2027 |
+| **Links** | [Source](https://github.com/leoalavi/KnowledgeFlow) |
 
 <br/>
 

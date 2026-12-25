@@ -32,6 +32,7 @@ export interface Project {
     | "Full-Stack Web"
     | "Applied AI Product"
     | "Mobile Development"
+    | "Backend Engineering"
     | "AI / Machine Learning";
   /** Concise recruiter-facing status badge, e.g. "In Development", "Launched · Live Event", "Industry Project" */
   status?: string;
@@ -257,34 +258,119 @@ export const projects: Record<string, Project> = {
         "Retrieval uses product attributes; embeddings are not used yet. Checkout, payment, inventory and customer profiles are out of scope.",
     },
   },
-  "cifar-10-image-classification": {
-    slug: "cifar-10-image-classification",
-    title: "CIFAR-10 Image Classification: PyTorch Benchmark",
+  visionbench: {
+    slug: "visionbench",
+    title: "VisionBench: Computer Vision Benchmark",
     category: "AI / Machine Learning",
-    status: "ML Foundations",
-    year: "Apr 2026 – Jul 2026",
+    status: "ML Benchmark",
+    year: "Apr 2026 – Dec 2026",
     description:
-      "An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled training and transfer-learning conditions. ResNet-18 achieved 87.48% test accuracy. The project includes Grad-CAM interpretability, INT8 quantisation, CLI inference and a live Gradio deployment.",
-    fullDescription:
-      "An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled training and transfer-learning conditions. ResNet-18 achieved 87.48% test accuracy using transfer learning, outperforming the custom CNN baseline. The project includes Grad-CAM visual interpretability, INT8 quantisation, command-line inference tools and a live Gradio demo deployed on Hugging Face Spaces.",
+      "A PyTorch benchmark comparing pretrained vision models, including DINOv2, SigLIP 2, ConvNeXt and ResNet-18, on accuracy, speed, memory and licensing. A linear probe on DINOv2 ViT-S/14 reached 97.47% test accuracy on the 10,000-image CIFAR-10 test set, compared with 87.48% for the project's original ResNet-18.",
     tags: [
       "Python",
       "PyTorch",
-      "torchvision",
-      "NumPy",
+      "Transformers",
+      "DINOv2",
+      "SigLIP 2",
       "Gradio",
-      "Hugging Face Spaces",
       "Grad-CAM",
+      "torchvision",
+      "pytest",
+      "GitHub Actions",
+      "Hugging Face Spaces",
     ],
     links: {
-      repo: "https://github.com/leoalavi/CIFAR-10-Image-Classification",
-      demo: "https://cifar10.leoalavi.dev",
+      repo: "https://github.com/leoalavi/VisionBench",
+      demo: "https://visionbench.leoalavi.dev",
     },
-    highlights: [
-      "Designed and implemented an end-to-end deep learning pipeline comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled conditions; ResNet-18 achieved 87.48% test accuracy using transfer learning, outperforming the custom CNN baseline",
-      "Extended the project with Grad-CAM interpretability, INT8 quantisation, command-line inference tools and a Gradio demo deployed on Hugging Face Spaces",
-    ],
+    caseStudy: {
+      context:
+        "Choosing a pretrained vision model takes more than an accuracy score: speed, memory and the licence of the weights decide whether it can be used in a product. VisionBench measures these together under one protocol. It grew out of my earlier CIFAR-10 image-classification study.",
+      whatIBuilt:
+        "A benchmark of five pretrained backbones with reproducible experiment configurations, a shared inference service, a command-line tool and a Gradio app for comparing models. The original study of a custom CNN, MobileNetV2 and ResNet-18 is preserved alongside it.",
+      contribution:
+        "Independent project covering the evaluation protocol, training and measurement pipeline, inference service, demo, tests and documentation.",
+      architecture:
+        "A model registry records each model's pinned weights and licence. The recommended default is DINOv2, chosen for accuracy, low CPU memory use and its Apache 2.0 licence. ConvNeXt V2 is measured but blocked by default because its weights are non-commercial.",
+      testing:
+        "Settings were selected on 5,000 validation images, and the 10,000 test images were scored only afterwards. The original 87.48% is slightly optimistic, because that run selected its best epoch on the test set. 177 automated tests pass (December 2026), run in GitHub Actions on Python 3.11 and 3.12; they check the software and evaluation rules, not model accuracy.",
+      deployment:
+        "The public Gradio demo runs on free Hugging Face Spaces hardware and includes the original models, DINOv2, SigLIP 2, ConvNeXt and ResNet-18. Each update is tested in an isolated container first, with a documented rollback.",
+      stakeholderImpact:
+        "Gives a measured basis for choosing a vision model for future projects, including whether its weights allow commercial use.",
+      currentStatus: "Benchmark complete, with source code and results public. DINOv2 reached 97.47% by training only 3,850 parameters. SigLIP 2 reached 96.77% with a linear probe and 94.10% zero-shot, with no CIFAR-10 training.",
+      limitations:
+        "Each trained result is a single run. CIFAR-10 has ten classes of 32×32 images and known near-duplicates between its training and test sets, so these scores do not predict accuracy on other images.",
+    },
   },
+  knowledgeflow: {
+    slug: "knowledgeflow",
+    title: "KnowledgeFlow: Document Processing Service",
+    category: "Backend Engineering",
+    status: "Local Build Complete",
+    year: "Dec 2026 – Present",
+    description:
+      "An event-driven service that turns PDF and text documents into clean text chunks with page references for AI applications. Local development is complete and tested against emulators of S3, SQS and DynamoDB. It has not been deployed to AWS; deployment is planned for 2027.",
+    tags: ["Python", "FastAPI", "Pydantic", "Docker", "pytest", "DynamoDB API", "S3 API", "SQS API"],
+    links: {
+      repo: "https://github.com/leoalavi/KnowledgeFlow",
+    },
+    caseStudy: {
+      context:
+        "Applications that answer questions from documents all need the same groundwork: accept files safely, extract text, split it sensibly, remember which page each piece came from, and cope with broken files and crashed workers.",
+      whatIBuilt:
+        "An asynchronous service behind a small API. A client creates a job, uploads a file directly to object storage and later collects a versioned JSON result. It has no chatbot, embeddings or vector database, by design.",
+      contribution:
+        "Independent project covering the API, worker, document processing, access control, tests and documentation.",
+      architecture:
+        "Designed for serverless AWS: a FastAPI service and a queue worker use the S3, SQS and DynamoDB APIs, with Lambda entry points that have been run only locally. Jobs can be delivered more than once, so processing is idempotent and protected by time-limited leases, with retries and a dead-letter queue. Each PDF is parsed in a separate, restricted process, and clients can reach only their own jobs.",
+      testing:
+        "145 unit tests and 23 integration tests passing (December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after six workers were killed and the database was restarted.",
+      deployment:
+        "Runs locally in containers. Nothing has been deployed to AWS, and no AWS account has been used.",
+      stakeholderImpact:
+        "Sylla is the first intended consumer, but the two are not connected yet.",
+      currentStatus: "Local development complete. AWS deployment planned for 2027.",
+      limitations:
+        "PDF and plain text only, with no OCR. It has been tested only with synthetic documents, and cloud permissions, scaling and cost are unverified.",
+      nextSteps:
+        "AWS infrastructure with Terraform, deployment and monitoring, followed by a connection to Sylla. None of this is implemented yet.",
+      nextStepsLabel: "Planned for 2027",
+    },
+  },
+};
+
+/**
+ * The resume keeps this entry as it was written for the resume PDF. The current
+ * version of the project is `projects.visionbench`.
+ */
+export const cifar10ResumeEntry: Project = {
+  slug: "cifar-10-image-classification",
+  title: "CIFAR-10 Image Classification: PyTorch Benchmark",
+  category: "AI / Machine Learning",
+  status: "ML Foundations",
+  year: "Apr 2026 – Jul 2026",
+  description:
+    "An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled training and transfer-learning conditions. ResNet-18 achieved 87.48% test accuracy. The project includes Grad-CAM interpretability, INT8 quantisation, CLI inference and a live Gradio deployment.",
+  fullDescription:
+    "An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled training and transfer-learning conditions. ResNet-18 achieved 87.48% test accuracy using transfer learning, outperforming the custom CNN baseline. The project includes Grad-CAM visual interpretability, INT8 quantisation, command-line inference tools and a live Gradio demo deployed on Hugging Face Spaces.",
+  tags: [
+    "Python",
+    "PyTorch",
+    "torchvision",
+    "NumPy",
+    "Gradio",
+    "Hugging Face Spaces",
+    "Grad-CAM",
+  ],
+  links: {
+    repo: "https://github.com/leoalavi/CIFAR-10-Image-Classification",
+    demo: "https://cifar10.leoalavi.dev",
+  },
+  highlights: [
+    "Designed and implemented an end-to-end deep learning pipeline comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled conditions; ResNet-18 achieved 87.48% test accuracy using transfer learning, outperforming the custom CNN baseline",
+    "Extended the project with Grad-CAM interpretability, INT8 quantisation, command-line inference tools and a Gradio demo deployed on Hugging Face Spaces",
+  ],
 };
 
 export interface Experience {

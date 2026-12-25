@@ -44,6 +44,11 @@ const nextConfig: NextConfig = {
         destination: "/projects/campus-navigation",
         statusCode: 301,
       },
+      {
+        source: "/projects/cifar-10-image-classification",
+        destination: "/projects/visionbench",
+        statusCode: 301,
+      },
     ];
   },
 };

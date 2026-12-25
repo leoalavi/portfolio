@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 
@@ -13,12 +14,23 @@ test("the old CIFAR-10 project address redirects to VisionBench", () => {
 
 test("KnowledgeFlow is not presented as deployed", () => {
   const data = read("../src/lib/data.ts");
-  const entry = data.slice(data.indexOf("  knowledgeflow: {"), data.indexOf("export const cifar10ResumeEntry"));
+  const entry = data.slice(data.indexOf("  knowledgeflow: {"), data.indexOf("export interface ResumeProject"));
   assert.match(entry, /has not been deployed to AWS; deployment is planned for 2027/);
   assert.doesNotMatch(entry, /demo:/);
 });
 
-test("the resume keeps its original project entry", () => {
-  assert.match(read("../src/app/resume/ResumeClient.tsx"), /cifar10ResumeEntry,\n\];/);
-  assert.match(read("../src/lib/data.ts"), /cifar10ResumeEntry: Project = \{[^]*87\.48% test accuracy/);
+test("the resume page uses the current project wording", () => {
+  const data = read("../src/lib/data.ts");
+  const resume = data.slice(data.indexOf("export const resumeProjects"), data.indexOf("export interface Experience"));
+  assert.match(resume, /97\.47% test accuracy on CIFAR-10 with DINOv2/);
+  assert.match(resume, /168 automated tests and locally validated AWS service integrations/);
+  assert.doesNotMatch(data, /CIFAR-10 Image Classification|CIFAR-10-Image-Classification/);
+});
+
+test("the resume download is the approved PDF", () => {
+  const pdf = readFileSync(new URL("../public/Leo_Resume.pdf", import.meta.url));
+  assert.equal(
+    createHash("sha256").update(pdf).digest("hex"),
+    "6d86e257c5f5af9e3244a7744e420372413c7199e105e994abe5a83a88684e69",
+  );
 });

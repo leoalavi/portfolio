@@ -67,18 +67,15 @@ export interface Project {
    * - Populated array: actual screenshots rendered.
    */
   screenshots?: string[];
-  /** When true, this entry is excluded from the resume projects section */
-  resumeHide?: boolean;
 }
 
 export const projects: Record<string, Project> = {
   "syllabus-sync": {
     slug: "syllabus-sync",
-    title: "Syllabus Sync: Full-Stack Student Productivity Platform",
+    title: "Syllabus Sync Ecosystem – Student Experience Platform",
     category: "Full-Stack Web",
     status: "MQ Incubator",
-    year: "Dec 2025 – Present",
-    resumeHide: true,
+    year: "December 2025 – Present",
     description:
       "One connected ecosystem, currently focused on Macquarie University: Syllabus Sync for academic planning, Sylla as its AI-assisted study layer, and Campus Navigation as a mobile wayfinding companion. Selected for the Macquarie University Incubator in May 2026.",
     tags: [
@@ -156,7 +153,7 @@ export const projects: Record<string, Project> = {
   },
   "campus-navigation": {
     slug: "campus-navigation",
-    title: "Campus Navigation – Flutter Campus Navigation App",
+    title: "Campus Navigation – Flutter Wayfinding App",
     category: "Mobile Development",
     status: "In Development",
     year: "August 2026 – Present",
@@ -166,6 +163,7 @@ export const projects: Record<string, Project> = {
       "Flutter",
       "Dart",
       "GoRouter",
+      "Google Maps",
       "Deep Linking",
       "GitHub Actions",
       "Flutter Testing",
@@ -260,10 +258,10 @@ export const projects: Record<string, Project> = {
   },
   visionbench: {
     slug: "visionbench",
-    title: "VisionBench: Computer Vision Benchmark",
+    title: "VisionBench – Computer Vision Model Benchmark",
     category: "AI / Machine Learning",
     status: "ML Benchmark",
-    year: "Apr 2026 – Dec 2026",
+    year: "April 2026 – Present",
     description:
       "A PyTorch benchmark comparing pretrained vision models, including DINOv2, SigLIP 2, ConvNeXt and ResNet-18, on accuracy, speed, memory and licensing. A linear probe on DINOv2 ViT-S/14 reached 97.47% test accuracy on the 10,000-image CIFAR-10 test set, compared with 87.48% for the project's original ResNet-18.",
     tags: [
@@ -272,6 +270,7 @@ export const projects: Record<string, Project> = {
       "Transformers",
       "DINOv2",
       "SigLIP 2",
+      "ConvNeXt",
       "Gradio",
       "Grad-CAM",
       "torchvision",
@@ -295,7 +294,7 @@ export const projects: Record<string, Project> = {
       testing:
         "Settings were selected on 5,000 validation images, and the 10,000 test images were scored only afterwards. The original 87.48% is slightly optimistic, because that run selected its best epoch on the test set. 177 automated tests pass (December 2026), run in GitHub Actions on Python 3.11 and 3.12; they check the software and evaluation rules, not model accuracy.",
       deployment:
-        "The public Gradio demo runs on free Hugging Face Spaces hardware and includes the original models, DINOv2, SigLIP 2, ConvNeXt and ResNet-18. Each update is tested in an isolated container first, with a documented rollback.",
+        "The public Gradio demo runs on free Hugging Face Spaces hardware and compares DINOv2, SigLIP 2 and ConvNeXt on an uploaded image, with explanations and zero-shot labels. Each update is tested in an isolated container first, with a documented rollback.",
       stakeholderImpact:
         "Gives a measured basis for choosing a vision model for future projects, including whether its weights allow commercial use.",
       currentStatus: "Benchmark complete, with source code and results public. DINOv2 reached 97.47% by training only 3,850 parameters. SigLIP 2 reached 96.77% with a linear probe and 94.10% zero-shot, with no CIFAR-10 training.",
@@ -305,12 +304,12 @@ export const projects: Record<string, Project> = {
   },
   knowledgeflow: {
     slug: "knowledgeflow",
-    title: "KnowledgeFlow: Document Processing Service",
+    title: "KnowledgeFlow – Cloud-Native Document Processing Platform",
     category: "Backend Engineering",
     status: "Local Build Complete",
-    year: "Dec 2026 – Present",
+    year: "December 2026 – Present",
     description:
-      "An event-driven service that turns PDF and text documents into clean text chunks with page references for AI applications. Local development is complete and tested against emulators of S3, SQS and DynamoDB. It has not been deployed to AWS; deployment is planned for 2027.",
+      "An event-driven document processing platform, designed for serverless AWS, that turns PDF and text documents into clean text chunks with page references for AI applications. Local development is complete and tested against emulators of S3, SQS and DynamoDB. It has not been deployed to AWS; deployment is planned for 2027.",
     tags: ["Python", "FastAPI", "Pydantic", "Docker", "pytest", "DynamoDB API", "S3 API", "SQS API"],
     links: {
       repo: "https://github.com/leoalavi/KnowledgeFlow",
@@ -325,7 +324,7 @@ export const projects: Record<string, Project> = {
       architecture:
         "Designed for serverless AWS: a FastAPI service and a queue worker use the S3, SQS and DynamoDB APIs, with Lambda entry points that have been run only locally. Jobs can be delivered more than once, so processing is idempotent and protected by time-limited leases, with retries and a dead-letter queue. Each PDF is parsed in a separate, restricted process, and clients can reach only their own jobs.",
       testing:
-        "145 unit tests and 23 integration tests passing (December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after six workers were killed and the database was restarted.",
+        "168 automated tests pass (145 unit and 23 integration, December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after six workers were killed and the database was restarted. A local load test on one laptop processed up to 704 documents per minute with four workers; this is not an AWS measurement.",
       deployment:
         "Runs locally in containers. Nothing has been deployed to AWS, and no AWS account has been used.",
       stakeholderImpact:
@@ -340,38 +339,77 @@ export const projects: Record<string, Project> = {
   },
 };
 
+export interface ResumeProject {
+  title: string;
+  period: string;
+  technologies: string;
+  links: { label: string; href: string }[];
+  description: string[];
+}
+
 /**
- * The resume keeps this entry as it was written for the resume PDF. The current
- * version of the project is `projects.visionbench`.
+ * Selected projects as worded in public/Leo_Resume.pdf, with the official project
+ * titles. Change them only together with the PDF; the portfolio's own project text is in `projects`.
  */
-export const cifar10ResumeEntry: Project = {
-  slug: "cifar-10-image-classification",
-  title: "CIFAR-10 Image Classification: PyTorch Benchmark",
-  category: "AI / Machine Learning",
-  status: "ML Foundations",
-  year: "Apr 2026 – Jul 2026",
-  description:
-    "An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled training and transfer-learning conditions. ResNet-18 achieved 87.48% test accuracy. The project includes Grad-CAM interpretability, INT8 quantisation, CLI inference and a live Gradio deployment.",
-  fullDescription:
-    "An end-to-end image-classification project comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled training and transfer-learning conditions. ResNet-18 achieved 87.48% test accuracy using transfer learning, outperforming the custom CNN baseline. The project includes Grad-CAM visual interpretability, INT8 quantisation, command-line inference tools and a live Gradio demo deployed on Hugging Face Spaces.",
-  tags: [
-    "Python",
-    "PyTorch",
-    "torchvision",
-    "NumPy",
-    "Gradio",
-    "Hugging Face Spaces",
-    "Grad-CAM",
-  ],
-  links: {
-    repo: "https://github.com/leoalavi/CIFAR-10-Image-Classification",
-    demo: "https://cifar10.leoalavi.dev",
+export const resumeProjects: ResumeProject[] = [
+  {
+    title: "Astronomy Open Night 2026 – Flutter Event Navigation App",
+    period: "July 2026 – September 2026",
+    technologies: "Flutter, Dart, Google Maps, Deep Linking, Xcode",
+    links: [
+      { label: "Web", href: "https://aon.syllabus-sync.app" },
+      { label: "App Store", href: "https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067" },
+      { label: "GitHub", href: "https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026" },
+    ],
+    description: [
+      "Co-developed and launched an event navigation application for Macquarie University’s Astronomy Open Night 2026, released on the App Store and web.",
+      "Contributed to map integration, localisation, automated testing and release preparation, and supported attendees during the live event.",
+    ],
   },
-  highlights: [
-    "Designed and implemented an end-to-end deep learning pipeline comparing a custom CNN, MobileNetV2 and ResNet-18 under controlled conditions; ResNet-18 achieved 87.48% test accuracy using transfer learning, outperforming the custom CNN baseline",
-    "Extended the project with Grad-CAM interpretability, INT8 quantisation, command-line inference tools and a Gradio demo deployed on Hugging Face Spaces",
-  ],
-};
+  {
+    title: "Sylla – AI-Assisted Study Platform",
+    period: "July 2026 – Present",
+    technologies: "Next.js, TypeScript, Supabase, Vercel AI SDK, Vitest",
+    links: [
+      { label: "Demo", href: "https://sylla.syllabus-sync.app" },
+      { label: "GitHub", href: "https://github.com/leoalavi/Sylla" },
+    ],
+    description: [
+      "Developed streaming AI chat, browser-saved conversation history and early study workflows for explanations, summaries and structured learning.",
+      "Integrated Sylla as an AI-assisted study layer within the Syllabus Sync ecosystem. The public demo currently uses mock study responses with live AI disabled.",
+    ],
+  },
+  {
+    title: "KnowledgeFlow – Cloud-Native Document Processing Platform",
+    period: "December 2026 – Present",
+    technologies: "Python, FastAPI, AWS Serverless, S3, SQS, DynamoDB, Docker, GitHub Actions",
+    links: [{ label: "GitHub", href: "https://github.com/leoalavi/KnowledgeFlow" }],
+    description: [
+      "Developed an event-driven document processing platform for AI applications, featuring asynchronous processing, text extraction, document chunking and citation-ready outputs.",
+      "Implemented resource isolation, scoped API authentication, automated retries and fault recovery, with 168 automated tests and locally validated AWS service integrations.",
+    ],
+  },
+  {
+    title: "Campus Navigation – Flutter Wayfinding App",
+    period: "August 2026 – Present",
+    technologies: "Flutter, Dart, GoRouter, Google Maps, GitHub Actions",
+    links: [{ label: "GitHub", href: "https://github.com/leoalavi/campus-navigation" }],
+    description: [
+      "Co-develop a campus wayfinding application supporting destination discovery, route previews and deep-link routing.",
+      "Develop accessibility-focused interfaces and automated Flutter tests to support application reliability and usability. Public release pending.",
+    ],
+  },
+  {
+    title: "VisionBench – Computer Vision Model Benchmark",
+    period: "April 2026 – Present",
+    technologies: "Python, PyTorch, DINOv2, SigLIP 2, ConvNeXt, Gradio",
+    links: [{ label: "GitHub", href: "https://github.com/leoalavi/VisionBench" }],
+    description: [
+      "Benchmarked modern computer vision models, including DINOv2, SigLIP 2, ConvNeXt and ResNet-18, across classification accuracy, inference latency and memory usage.",
+      "Achieved 97.47% test accuracy on CIFAR-10 with DINOv2, supported by reproducible experiments, 177 automated tests and an interactive Gradio deployment.",
+    ],
+  },
+];
 
 export interface Experience {
   title: string;
@@ -427,7 +465,7 @@ export const experiences: Experience[] = [
     title: "Web Developer",
     company: "SBR Group",
     period: "October 2023 – December 2024",
-    note: "Promoted from a three-month internship to a paid development role",
+    note: "Promoted from a three-month internship to a paid development role.",
     type: "technical",
     description: [
       "Improved the company’s WordPress website across mobile responsiveness, usability and page performance.",
@@ -460,6 +498,8 @@ export interface Education {
   institution: string;
   period: string;
   details: string[];
+  /** Shown on the About page only; not part of the resume */
+  coursework?: string;
 }
 
 export const education: Education[] = [
@@ -471,8 +511,9 @@ export const education: Education[] = [
       "Majors: Artificial Intelligence and Web & Mobile Application Development",
       "WAM: 76/100 (Distinction)",
       "Course requirements completed; conferral pending.",
-      "Relevant coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.",
     ],
+    coursework:
+      "Relevant coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.",
   },
   {
     degree: "Certificate IV in Information Technology (Programming)",
@@ -507,7 +548,7 @@ export const skillGroups: SkillGroup[] = [
     skills: ["PostgreSQL", "Supabase", "Row-Level Security (RLS)"],
   },
   {
-    label: "AI & Machine Learning",
+    label: "Artificial Intelligence & Machine Learning",
     skills: ["LLM Integration", "Vercel AI SDK", "PyTorch", "Computer Vision", "Transfer Learning", "Model Evaluation", "Grad-CAM"],
   },
   {

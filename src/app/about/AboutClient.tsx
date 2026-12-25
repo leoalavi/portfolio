@@ -322,6 +322,11 @@ export function AboutClient() {
                         • {d}
                       </li>
                     ))}
+                    {edu.coursework && (
+                      <li className="text-xs text-text-secondary leading-relaxed">
+                        • {edu.coursework}
+                      </li>
+                    )}
                   </ul>
                 </div>
               </motion.div>

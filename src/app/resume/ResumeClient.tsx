@@ -17,17 +17,8 @@ import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { fadeInUp, staggerContainer } from "@/lib/utils";
 import { motion } from "framer-motion";
 import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL, PHONE } from "@/lib/constants";
-import { cifar10ResumeEntry, experiences, education, skillGroups, projects } from "@/lib/data";
+import { experiences, education, resumeProjects, skillGroups } from "@/lib/data";
 import { SITE_URL } from "@/lib/constants";
-
-/** Curated project selection and order for the resume, independent of the main portfolio grid order */
-const resumeProjects = [
-  projects["astronomy-open-night"],
-  projects["sylla"],
-  projects["salesforce-ai-retail-agent"],
-  projects["campus-navigation"],
-  cifar10ResumeEntry,
-];
 
 export function ResumeClient() {
   return (
@@ -78,7 +69,7 @@ export function ResumeClient() {
                   </p>
                   <div className="flex flex-col gap-2 text-text-secondary text-sm">
                     <div className="flex items-center gap-2">
-                      <MapPin size={14} className="text-text-muted" /> Sydney, Australia
+                      <MapPin size={14} className="text-text-muted" /> Sydney, NSW, Australia
                     </div>
                     <div className="flex items-center gap-2">
                       <Globe size={14} className="text-text-muted" /> Australian citizen
@@ -230,16 +221,6 @@ export function ResumeClient() {
                             <ExternalLink size={12} /> {exp.links.demoLabel ?? "Website"}
                           </a>
                         )}
-                        {exp.links.info && (
-                          <a
-                            href={exp.links.info}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                          >
-                            <ExternalLink size={12} /> {exp.links.infoLabel ?? "Project Info"}
-                          </a>
-                        )}
                         {exp.links.repo && (
                           <a
                             href={exp.links.repo}
@@ -268,80 +249,38 @@ export function ResumeClient() {
                 <h3 className="text-lg font-bold text-foreground">Selected Projects</h3>
               </div>
               <div className="space-y-4">
-                {resumeProjects
-                  .filter((p) => !p.resumeHide)
-                  .map((project) => (
-                  <div key={project.slug} className="glass-card p-6">
+                {resumeProjects.map((project) => (
+                  <div key={project.title} className="glass-card p-6">
                     <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-3 gap-1">
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <h4 className="text-lg font-semibold text-foreground">
-                          {project.title}
-                        </h4>
-                        {project.status && (
-                          <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-secondary/10 text-secondary border border-secondary/20">
-                            {project.status}
-                          </span>
-                        )}
-                      </div>
-                      <span className="text-xs text-text-muted shrink-0">{project.year}</span>
+                      <h4 className="text-lg font-semibold text-foreground">
+                        {project.title}
+                      </h4>
+                      <span className="text-xs text-text-muted shrink-0">{project.period}</span>
                     </div>
                     <p className="text-xs text-accent-light font-medium mb-3">
-                      {project.tags.join(" · ")}
+                      {project.technologies}
                     </p>
-                    <p className="text-sm text-text-secondary leading-relaxed">
-                      {project.description}
-                    </p>
+                    <ul className="space-y-1.5">
+                      {project.description.map((d) => (
+                        <li key={d} className="flex items-start gap-2 text-sm text-text-secondary">
+                          <span className="text-accent mt-1 shrink-0">▸</span>
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
                     <div className="flex flex-wrap gap-x-3 gap-y-2 mt-4">
-                      {project.links.repo && (
+                      {project.links.map((link) => (
                         <a
-                          href={project.links.repo}
+                          key={link.href}
+                          href={link.href}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
                         >
-                          <GithubIcon size={12} /> {project.links.repoLabel ?? "GitHub"}
+                          {link.label === "GitHub" ? <GithubIcon size={12} /> : <ExternalLink size={12} />}{" "}
+                          {link.label}
                         </a>
-                      )}
-                      {project.links.repoAlt && (
-                        <a
-                          href={project.links.repoAlt}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                        >
-                          <GithubIcon size={12} /> {project.links.repoAltLabel ?? "GitHub"}
-                        </a>
-                      )}
-                      {project.links.demo && (
-                        <a
-                          href={project.links.demo}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                        >
-                          {project.links.demoLabel ?? "Live Demo"} ↗
-                        </a>
-                      )}
-                      {project.links.store && (
-                        <a
-                          href={project.links.store}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                        >
-                          {project.links.storeLabel ?? "App Store"} ↗
-                        </a>
-                      )}
-                      {project.links.info && (
-                        <a
-                          href={project.links.info}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs text-accent hover:text-accent-light transition-colors flex items-center gap-1"
-                        >
-                          {project.links.infoLabel ?? "Project Info"} ↗
-                        </a>
-                      )}
+                      ))}
                     </div>
                   </div>
                 ))}

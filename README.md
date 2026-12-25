@@ -266,7 +266,7 @@ Live site: [https://www.leoalavi.dev](https://www.leoalavi.dev)
 
 ## 📌 Featured Portfolio Projects
 
-### 1. Syllabus Sync - Full-Stack Student Productivity Platform
+### 1. Syllabus Sync Ecosystem - Student Experience Platform
 
 A full-stack student productivity platform for Macquarie University students, covering academic planning, deadlines and campus information, with a connected AI-assisted study layer through Sylla. Co-founded and co-developed with Raouf Abedini; my work includes frontend, authentication, accessibility and testing. Runs on Cloudflare Workers. Selected for the Macquarie University Incubator in May 2026.
 
@@ -286,13 +286,13 @@ An AI-assisted study application with streaming chat, browser-saved conversation
 | **Status** | In development |
 | **Links** | [Public Demo](https://sylla.syllabus-sync.app/) · [Source](https://github.com/leoalavi/Sylla) |
 
-### 3. Campus Navigation - Flutter Campus Navigation App
+### 3. Campus Navigation - Flutter Wayfinding App
 
 A Flutter campus navigation app supporting destination discovery, route previews, transport information and access to key university locations, with destination-based deep linking from Syllabus Sync. Co-developed with Mohammad Raouf Abedini; not yet released on the app stores.
 
 | | |
 | :--- | :--- |
-| **Stack** | Flutter · Dart · GoRouter · Deep Linking · GitHub Actions · Flutter Testing |
+| **Stack** | Flutter · Dart · GoRouter · Google Maps · Deep Linking · GitHub Actions · Flutter Testing |
 | **Status** | In development |
 | **Links** | [Source](https://github.com/leoalavi/campus-navigation) |
 
@@ -306,7 +306,7 @@ A Flutter event navigation app co-developed with Mohammad Raouf Abedini and laun
 | **Status** | Launched, live event (July 2026 - September 2026) |
 | **Links** | [App Store](https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067) · [Web App](https://aon.syllabus-sync.app/) · [Source](https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026) |
 
-### 5. Salesforce AI Retail Agent
+### 5. Salesforce AI Shopping Agent - Industry Capstone Project
 
 A six-person Macquarie University capstone (COMP3850 PACE) with Salesforce as industry partner, delivered as a working prototype. The source repository is private.
 
@@ -315,18 +315,18 @@ A six-person Macquarie University capstone (COMP3850 PACE) with Salesforce as in
 | **Stack** | Python · FastAPI · React · Supabase · LLM integration · pytest |
 | **Status** | Team prototype |
 
-### 6. VisionBench - Computer Vision Benchmark
+### 6. VisionBench - Computer Vision Model Benchmark
 
-A PyTorch benchmark comparing DINOv2, SigLIP 2, ConvNeXt and ResNet-18 on accuracy, speed, memory and licensing. A linear probe on DINOv2 ViT-S/14 reached 97.47% on the 10,000-image CIFAR-10 test set (single run), compared with 87.48% for the original ResNet-18. 177 automated tests pass in CI. The public demo includes the original and modern models.
+A PyTorch benchmark comparing DINOv2, SigLIP 2, ConvNeXt and ResNet-18 on accuracy, speed, memory and licensing. A linear probe on DINOv2 ViT-S/14 reached 97.47% on the 10,000-image CIFAR-10 test set (single run), compared with 87.48% for the original ResNet-18. 177 automated tests pass in CI. The public demo compares DINOv2, SigLIP 2 and ConvNeXt.
 
 | | |
 | :--- | :--- |
-| **Stack** | Python · PyTorch · Transformers · torchvision · Gradio · pytest |
+| **Stack** | Python · PyTorch · Transformers · DINOv2 · SigLIP 2 · ConvNeXt · Gradio · pytest |
 | **Links** | [Live Demo](https://visionbench.leoalavi.dev) · [Source](https://github.com/leoalavi/VisionBench) |
 
-### 7. KnowledgeFlow - Document Processing Service
+### 7. KnowledgeFlow - Cloud-Native Document Processing Platform
 
-An event-driven service that turns PDF and text documents into text chunks with page references for AI applications. Local development is complete and tested against emulators of the AWS services. It has not been deployed to AWS.
+An event-driven document processing platform, designed for serverless AWS, that turns PDF and text documents into text chunks with page references for AI applications. Local development is complete and tested against emulators of the AWS services. It has not been deployed to AWS.
 
 | | |
 | :--- | :--- |

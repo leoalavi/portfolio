@@ -322,7 +322,7 @@ An end-to-end image-classification project comparing a custom CNN, MobileNetV2 a
 | | |
 | :--- | :--- |
 | **Stack** | Python · PyTorch · torchvision · Gradio · Hugging Face Spaces |
-| **Links** | [Live Demo](https://cifar10.leoalavi.dev) · [Source](https://github.com/leoalavi/CIFAR-10-Image-Classification) |
+| **Links** | [Live Demo](https://cifar10.leoalavi.dev) · [Source](https://github.com/leoalavi/VisionBench) |
 
 <br/>
 

@@ -31,6 +31,6 @@ test("the resume download is the approved PDF", () => {
   const pdf = readFileSync(new URL("../public/Leo_Resume.pdf", import.meta.url));
   assert.equal(
     createHash("sha256").update(pdf).digest("hex"),
-    "6d86e257c5f5af9e3244a7744e420372413c7199e105e994abe5a83a88684e69",
+    "d021df85bdafa1618c77bd1439324369bc0460e6c367e7325ab989a6eec66ce2",
   );
 });

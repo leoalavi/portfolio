@@ -348,8 +348,8 @@ export interface ResumeProject {
 }
 
 /**
- * Selected projects as worded in public/Leo_Resume.pdf, with the official project
- * titles. Change them only together with the PDF; the portfolio's own project text is in `projects`.
+ * Selected projects exactly as worded in public/Leo_Resume.pdf. Change them only
+ * together with the PDF; the portfolio's own project text is in `projects`.
  */
 export const resumeProjects: ResumeProject[] = [
   {

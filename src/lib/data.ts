@@ -510,7 +510,7 @@ export const education: Education[] = [
     details: [
       "Majors: Artificial Intelligence and Web & Mobile Application Development",
       "WAM: 76/100 (Distinction)",
-      "Course requirements completed; conferral pending.",
+      "Degree requirements completed in November 2026; expected graduation in February 2027",
     ],
     coursework:
       "Relevant coursework and practical development across software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.",
@@ -557,6 +557,6 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: "Cloud & DevOps",
-    skills: ["Git", "GitHub", "GitHub Actions", "CI/CD", "Vercel", "Cloudflare Workers", "AWS (Foundational)", "Microsoft Azure (Foundational)"],
+    skills: ["Git", "GitHub", "GitHub Actions", "CI/CD", "Docker", "Vercel", "Cloudflare Workers", "AWS (Foundational)", "Microsoft Azure (Foundational)"],
   },
 ];

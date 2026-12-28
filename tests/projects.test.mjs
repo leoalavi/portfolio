@@ -23,7 +23,7 @@ test("the resume page uses the current project wording", () => {
   const data = read("../src/lib/data.ts");
   const resume = data.slice(data.indexOf("export const resumeProjects"), data.indexOf("export interface Experience"));
   assert.match(resume, /97\.47% test accuracy on CIFAR-10 with DINOv2/);
-  assert.match(resume, /168 automated tests and locally validated AWS service integrations/);
+  assert.match(resume, /177 automated tests and locally validated AWS service integrations/);
   assert.doesNotMatch(data, /CIFAR-10 Image Classification|CIFAR-10-Image-Classification/);
 });
 
@@ -31,6 +31,6 @@ test("the resume download is the approved PDF", () => {
   const pdf = readFileSync(new URL("../public/Leo_Resume.pdf", import.meta.url));
   assert.equal(
     createHash("sha256").update(pdf).digest("hex"),
-    "d021df85bdafa1618c77bd1439324369bc0460e6c367e7325ab989a6eec66ce2",
+    "ee28bb5f60f56b75b21c61610f320415f79e5f7ecbe095a94b3795a5f78c26e5",
   );
 });

@@ -278,7 +278,7 @@ A full-stack student productivity platform for Macquarie University students, co
 
 ### 2. Sylla - AI-Assisted Study Platform
 
-An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, built as a study layer for Syllabus Sync. Still under active development: live AI is switched off in the public demo, which returns labelled preview replies.
+An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, built as a study layer for Syllabus Sync. Still under active development: live AI functionality is temporarily disabled, and the public demo returns labelled preview replies.
 
 | | |
 | :--- | :--- |

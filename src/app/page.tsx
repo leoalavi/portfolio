@@ -146,7 +146,7 @@ export default function Home() {
               {[
                 {
                   icon: GraduationCap,
-                  text: "Macquarie University · IT Graduate",
+                  text: "Bachelor of IT · Degree Requirements Completed",
                 },
                 { icon: Briefcase, text: "Software Intern at Calumino · Jul–Sep 2026" },
                 { icon: MapPin, text: "Sydney, Australia" },

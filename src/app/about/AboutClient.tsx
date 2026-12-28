@@ -110,7 +110,7 @@ export function AboutClient() {
                 <MapPin size={12} /> Sydney, Australia
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
-                <GraduationCap size={12} /> Macquarie University · IT Graduate
+                <GraduationCap size={12} /> Bachelor of IT · Degree Requirements Completed
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-overlay-subtle border border-border-subtle text-text-muted text-xs font-medium">
                 <Globe size={12} /> Australian citizen
@@ -183,7 +183,7 @@ export function AboutClient() {
 
             {/* Stats */}
             {[
-              { value: "2026", label: "Degree Completed", color: "text-accent" },
+              { value: "Feb 2027", label: "Expected Graduation", color: "text-accent" },
               { value: "Full-Stack", label: "Primary Focus", color: "text-secondary" },
               { value: "AI + Cloud", label: "Focus Areas", color: "text-warm" },
             ].map((s) => (

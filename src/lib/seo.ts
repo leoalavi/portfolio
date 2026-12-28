@@ -9,7 +9,7 @@ import {
 
 export const SITE_TITLE = "Leo Alavi | Software Engineer | Full-Stack, AI & Cloud";
 export const SITE_DESCRIPTION =
-  "Leo Alavi is a Software Engineer in Sydney working across full-stack, AI and cloud technologies. Macquarie University IT Graduate.";
+  "Leo Alavi is a Software Engineer in Sydney working across full-stack, AI and cloud technologies. Completed the degree requirements for a Bachelor of Information Technology at Macquarie University; graduation expected February 2027.";
 
 export const PROFILE_IMAGE = "/leo-alavi.webp";
 export const PROFILE_IMAGE_WIDTH = 444;

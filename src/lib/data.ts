@@ -112,7 +112,7 @@ export const projects: Record<string, Project> = {
       stakeholderImpact:
         "Presented to Macquarie University academics and stakeholders, leading to selection for the Macquarie University Incubator in May 2026. Participating in customer discovery, product validation, mentoring and founder development through the Incubator and the EDUCATE accelerator.",
       currentStatus:
-        "Live and in active development. New registrations are currently closed, and Sylla's live AI is switched off.",
+        "Live and in active development. New registrations are currently closed, and Sylla's live AI functionality is temporarily disabled.",
       limitations:
         "Built and tested around Macquarie University only. The handoff to Campus Navigation is implemented but not yet enabled in production, because Campus Navigation has not been publicly released. Support for other Australian universities is a long-term aim, not a current capability.",
       nextSteps:
@@ -126,7 +126,7 @@ export const projects: Record<string, Project> = {
     status: "In Development",
     year: "July 2026 – Present",
     description:
-      "An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, designed as a study layer for Syllabus Sync. Under active development: the public demo returns labelled preview replies.",
+      "An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, designed as a study layer for Syllabus Sync. Live AI functionality is temporarily disabled, so the public demo returns labelled preview replies.",
     tags: [
       "Next.js",
       "React",
@@ -144,7 +144,7 @@ export const projects: Record<string, Project> = {
     fullDescription:
       "Sylla is an AI-assisted study application built with Next.js, React, TypeScript, Tailwind CSS, Supabase and the Vercel AI SDK. It has a streaming chat interface, conversation history saved in the browser and early study workflows, and is designed as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem.",
     impact:
-      "Under active development. Live AI chat is implemented but switched off in the public demo, which returns clearly labelled preview replies. The study tools run on a mock provider, and conversations are saved only in the browser. Document retrieval, agents, server-side history and a wider evaluation suite are planned, not built.",
+      "Under active development. Live AI functionality is temporarily disabled, and the public demo returns clearly labelled preview replies. The study tools run on a mock provider, and conversations are saved only in the browser. Document retrieval, agents, server-side history and a wider evaluation suite are planned, not built.",
     highlights: [
       "Built an AI-assisted study application with streaming responses, conversation history and study workflows using Next.js, TypeScript, Supabase and the Vercel AI SDK",
       "Developed early study features and workflows for explanations, summaries and structured learning support",
@@ -324,7 +324,7 @@ export const projects: Record<string, Project> = {
       architecture:
         "Designed for serverless AWS: a FastAPI service and a queue worker use the S3, SQS and DynamoDB APIs, with Lambda entry points that have been run only locally. Jobs can be delivered more than once, so processing is idempotent and protected by time-limited leases, with retries and a dead-letter queue. Each PDF is parsed in a separate, restricted process, and clients can reach only their own jobs.",
       testing:
-        "168 automated tests pass (145 unit and 23 integration, December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after six workers were killed and the database was restarted. A local load test on one laptop processed up to 704 documents per minute with four workers; this is not an AWS measurement.",
+        "168 automated tests pass (145 unit and 23 integration, December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after workers were terminated without warning six times and the database was restarted. A local load test on one laptop processed up to 704 documents per minute with four workers; this is not an AWS measurement.",
       deployment:
         "Runs locally in containers. Nothing has been deployed to AWS, and no AWS account has been used.",
       stakeholderImpact:

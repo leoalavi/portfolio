@@ -219,7 +219,7 @@ export const projects: Record<string, Project> = {
       challenges:
         "Coordinating a release against a fixed event date meant getting Apple's signing, provisioning and TestFlight process right under time pressure, and incorporating organiser feedback on content and venues without derailing the schedule.",
       testing:
-        "Unit, widget and web tests (1,751 passing at the last run, December 2026), plus final testing and an external organiser review through TestFlight before the event.",
+        "Unit, widget and web tests (1,754 passing at the last run, December 2026), plus final testing and an external organiser review through TestFlight before the event.",
       deployment:
         "Launched for Astronomy Open Night 2026 on the Apple App Store and the web, following external TestFlight testing and organiser review.",
       stakeholderImpact:

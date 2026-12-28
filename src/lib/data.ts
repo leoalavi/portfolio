@@ -324,7 +324,7 @@ export const projects: Record<string, Project> = {
       architecture:
         "Designed for serverless AWS: a FastAPI service and a queue worker use the S3, SQS and DynamoDB APIs, with Lambda entry points that have been run only locally. Jobs can be delivered more than once, so processing is idempotent and protected by time-limited leases, with retries and a dead-letter queue. Each PDF is parsed in a separate, restricted process, and clients can reach only their own jobs.",
       testing:
-        "168 automated tests pass (145 unit and 23 integration, December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after workers were terminated without warning six times and the database was restarted. A local load test on one laptop processed up to 704 documents per minute with four workers; this is not an AWS measurement.",
+        "177 automated tests pass (153 unit and 24 integration, December 2026), run in GitHub Actions. In a local crash test, all 60 documents completed after workers were terminated without warning six times and the database was restarted. A local load test on one laptop processed up to 704 documents per minute with four workers; this is not an AWS measurement.",
       deployment:
         "Runs locally in containers. Nothing has been deployed to AWS, and no AWS account has been used.",
       stakeholderImpact:
@@ -386,7 +386,7 @@ export const resumeProjects: ResumeProject[] = [
     links: [{ label: "GitHub", href: "https://github.com/leoalavi/KnowledgeFlow" }],
     description: [
       "Developed an event-driven document processing platform for AI applications, featuring asynchronous processing, text extraction, document chunking and citation-ready outputs.",
-      "Implemented resource isolation, scoped API authentication, automated retries and fault recovery, with 168 automated tests and locally validated AWS service integrations.",
+      "Implemented resource isolation, scoped API authentication, automated retries and fault recovery, with 177 automated tests and locally validated AWS service integrations.",
     ],
   },
   {

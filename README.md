@@ -17,7 +17,7 @@
 
 <br/>
 
-# leoalavi.dev - Personal Portfolio
+# leoalavi.dev — Personal Portfolio
 
 > **A modern personal portfolio built with Next.js, React, TypeScript and Tailwind CSS, showcasing my full-stack, AI and Flutter mobile projects.**
 
@@ -25,7 +25,7 @@ This repository contains the personal portfolio of **Leo Alavi**, a software eng
 
 The website presents my software-engineering experience, technical projects, education and current focus across full-stack development, AI and cloud technologies.
 
-**[🔗 Live Site](https://www.leoalavi.dev)** &nbsp;·&nbsp; **[💼 LinkedIn](https://linkedin.com/in/leo-alavi)** &nbsp;·&nbsp; **[🐙 GitHub](https://github.com/leoalavi)**
+**[🔗 Live Site](https://www.leoalavi.dev)** &nbsp;·&nbsp; **[💼 LinkedIn](https://www.linkedin.com/in/leo-alavi/)** &nbsp;·&nbsp; **[🐙 GitHub](https://github.com/leoalavi)**
 
 <br/>
 
@@ -38,6 +38,7 @@ The website presents my software-engineering experience, technical projects, edu
 This portfolio was built to present my technical work in a clear, accessible and professional way as evidence of practical software engineering.
 
 It includes:
+
 - full-stack web projects built with Next.js, React, TypeScript, Supabase and PostgreSQL
 - Flutter mobile-development work
 - applied AI and machine-learning projects using Python, PyTorch and the Vercel AI SDK
@@ -52,7 +53,7 @@ It includes:
 
 ## ✨ Highlights
 
-```
+```text
 ╔══════════════════════════════════════════════════════════════════════╗
 ║  🌓  System-aware light and dark theme                               ║
 ║  📱  Responsive design across mobile, tablet and desktop             ║
@@ -174,6 +175,7 @@ The design aims to remain visually distinctive without reducing readability, acc
 The portfolio is designed with accessibility and maintainability in mind.
 
 Current quality considerations include:
+
 - semantic HTML and logical heading structure
 - keyboard-accessible navigation
 - visible focus states
@@ -218,6 +220,9 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 ```bash
 # Run lint
 npm run lint
+
+# Run tests
+npm test
 
 # Run production build
 npm run build
@@ -278,12 +283,12 @@ A full-stack student productivity platform for Macquarie University students, co
 
 ### 2. Sylla - AI-Assisted Study Platform
 
-An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, built as a study layer for Syllabus Sync. Still under active development: live AI functionality is temporarily disabled, and the public demo returns labelled preview replies.
+An AI-assisted study application with streaming chat, browser-saved conversation history and early study workflows, built as a study layer for Syllabus Sync. Live AI functionality is temporarily disabled, and the public demo returns labelled preview replies.
 
 | | |
 | :--- | :--- |
 | **Stack** | Next.js · React · TypeScript · Tailwind CSS · Vercel AI SDK · Supabase · Vitest |
-| **Status** | In development |
+| **Status** | Preview — Live AI Temporarily Disabled |
 | **Links** | [Public Demo](https://sylla.syllabus-sync.app/) · [Source](https://github.com/leoalavi/Sylla) |
 
 ### 3. Campus Navigation - Flutter Wayfinding App
@@ -293,7 +298,7 @@ A Flutter campus navigation app supporting destination discovery, route previews
 | | |
 | :--- | :--- |
 | **Stack** | Flutter · Dart · GoRouter · Google Maps · Deep Linking · GitHub Actions · Flutter Testing |
-| **Status** | In development |
+| **Status** | In Development — Public Release Pending |
 | **Links** | [Source](https://github.com/leoalavi/campus-navigation) |
 
 ### 4. Astronomy Open Night 2026 - Flutter Event Navigation App
@@ -303,7 +308,7 @@ A Flutter event navigation app co-developed with Mohammad Raouf Abedini and laun
 | | |
 | :--- | :--- |
 | **Stack** | Flutter · Dart · Google Maps SDK · Deep Linking · Xcode |
-| **Status** | Launched, live event (July 2026 - September 2026) |
+| **Status** | Completed; launched for the live event (July 2026 - September 2026) |
 | **Links** | [App Store](https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067) · [Web App](https://aon.syllabus-sync.app/) · [Source](https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026) |
 
 ### 5. Salesforce AI Shopping Agent - Industry Capstone Project
@@ -350,7 +355,7 @@ No open-source licence file is currently included in this repository, so all rig
 
 ### `> ping --author`
 
-```
+```text
 > Target      : Leo Alavi — Software Engineer
 > University  : Macquarie University
 > Degree      : Bachelor of Information Technology
